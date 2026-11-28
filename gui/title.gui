@@ -1,4 +1,8 @@
 script: "/gui/title_gui.gui_script"
+fonts {
+  name: "always_on_top"
+  font: "/builtins/fonts/debug/always_on_top.font"
+}
 textures {
   name: "tree"
   texture: "/assets/tree.atlas"
@@ -13,6 +17,55 @@ nodes {
   id: "box"
   inherit_alpha: true
   size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  position {
+    x: 483.0
+    y: 135.0
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "Your last cat has already lost\n"
+  "\n"
+  "\n"
+  "\n"
+  "\n"
+  " of its nine lives.\n"
+  "\n"
+  "ENTER to start\n"
+  ""
+  font: "always_on_top"
+  id: "text"
+  inherit_alpha: true
+  shadow_alpha: 0.02
+}
+nodes {
+  position {
+    x: 483.0
+    y: 146.0
+  }
+  scale {
+    x: 1.5
+    y: 1.5
+    z: 1.5
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  color {
+    y: 0.0
+    z: 0.0
+  }
+  type: TYPE_TEXT
+  text: "0"
+  font: "always_on_top"
+  id: "score"
+  inherit_alpha: true
+  shadow_alpha: 0.02
 }
 material: "/builtins/materials/gui.material"
 adjust_reference: ADJUST_REFERENCE_PARENT
