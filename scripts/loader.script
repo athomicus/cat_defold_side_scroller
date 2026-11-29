@@ -2,7 +2,7 @@ local game_state = require("main.game_state")
 local LEVELS = { "#level1", "#level2","#level3" }   -- id komponentów proxy, po kolei
 
 function init(self)
-	print("ADRES LOADERA:", msg.url())
+	--print("ADRES LOADERA:", msg.url())
 	msg.post(".", "acquire_input_focus")   -- klawisze muszą przejść przez ładowarkę
 	self.index = 1
 	self.loading = false

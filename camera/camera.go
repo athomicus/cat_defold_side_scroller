@@ -1,6 +1,6 @@
 components {
   id: "camera1"
-  component: "/camera/camera.script"
+  component: "/scripts/camera.script"
 }
 embedded_components {
   id: "camera"

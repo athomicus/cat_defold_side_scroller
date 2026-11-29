@@ -1,7 +1,7 @@
 name: "dark"
 instances {
   id: "player"
-  prototype: "/main/player/player.go"
+  prototype: "/player/player.go"
   position {
     x: 50.0
     y: 52.0
@@ -185,7 +185,7 @@ embedded_instances {
   id: "splatter"
   data: "components {\n"
   "  id: \"splatter\"\n"
-  "  component: \"/assets/splatter.script\"\n"
+  "  component: \"/scripts/splatter.script\"\n"
   "}\n"
   "embedded_components {\n"
   "  id: \"splat_factory\"\n"
@@ -241,7 +241,7 @@ embedded_instances {
   id: "exit"
   data: "components {\n"
   "  id: \"exit\"\n"
-  "  component: \"/main/exit.script\"\n"
+  "  component: \"/scripts/exit.script\"\n"
   "}\n"
   "embedded_components {\n"
   "  id: \"collisionobject\"\n"
@@ -279,7 +279,7 @@ embedded_instances {
   id: "save_position"
   data: "components {\n"
   "  id: \"checkpoint\"\n"
-  "  component: \"/main/checkpoint.script\"\n"
+  "  component: \"/scripts/checkpoint.script\"\n"
   "}\n"
   "embedded_components {\n"
   "  id: \"collisionobject\"\n"

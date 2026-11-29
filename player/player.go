@@ -1,6 +1,6 @@
 components {
   id: "player"
-  component: "/main/player/player.script"
+  component: "/scripts/player.script"
 }
 embedded_components {
   id: "collisionobject"
@@ -42,5 +42,11 @@ embedded_components {
   "  sampler: \"texture_sampler\"\n"
   "  texture: \"/assets/player.tilesource\"\n"
   "}\n"
+  ""
+}
+embedded_components {
+  id: "die_sound"
+  type: "sound"
+  data: "sound: \"/main/sfx/cat_die.wav\"\n"
   ""
 }

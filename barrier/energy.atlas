@@ -1,0 +1,10 @@
+images {
+  image: "/barrier/beam.png"
+}
+images {
+  image: "/barrier/glow.png"
+}
+images {
+  image: "/barrier/spark.png"
+}
+extrude_borders: 2

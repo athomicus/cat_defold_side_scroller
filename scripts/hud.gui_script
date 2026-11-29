@@ -9,11 +9,6 @@ function init(self)
 	self.deaths_node = gui.get_node("deaths")
 end
 
-function final(self)
-	-- Add finalization code here
-	-- Learn more: https://defold.com/manuals/script/
-	-- Remove this function if not needed
-end
 
 
 

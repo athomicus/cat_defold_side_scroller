@@ -1,4 +1,4 @@
 images {
-  image: "/gui/cat_dead.png"
+  image: "/assets/cat_dead.png"
 }
 extrude_borders: 2

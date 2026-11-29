@@ -1,6 +1,6 @@
 components {
   id: "gear64"
-  component: "/assets/gear64.script"
+  component: "/scripts/gear64.script"
 }
 embedded_components {
   id: "sprite"

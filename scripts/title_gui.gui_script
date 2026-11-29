@@ -11,7 +11,7 @@ function init(self)
 
 function on_input(self, action_id, action)
 	if action_id == START and action.pressed then
-		print("Start gry")
+		--print("Start gry")
 		msg.post("loader:/loader#loader", "next_level")
 		return true
 	end

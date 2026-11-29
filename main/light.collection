@@ -1,14 +1,14 @@
 name: "light"
 instances {
   id: "level"
-  prototype: "/level/level.go"
+  prototype: "/assets/level.go"
   position {
     z: -0.1
   }
 }
 instances {
   id: "player"
-  prototype: "/main/player/player.go"
+  prototype: "/player/player.go"
   position {
     x: 181.0
     y: 62.0
@@ -31,7 +31,7 @@ instances {
 }
 instances {
   id: "trees_bushes"
-  prototype: "/level/trees_bushes.go"
+  prototype: "/assets/trees_bushes.go"
   position {
     x: 13620.0
     y: -96.0
@@ -64,11 +64,11 @@ embedded_instances {
   children: "glow"
   data: "components {\n"
   "  id: \"barrier\"\n"
-  "  component: \"/energy/barrier.script\"\n"
+  "  component: \"/scripts/barrier.script\"\n"
   "}\n"
   "components {\n"
   "  id: \"sparks\"\n"
-  "  component: \"/energy/sparks.particlefx\"\n"
+  "  component: \"/barrier/sparks.particlefx\"\n"
   "}\n"
   "embedded_components {\n"
   "  id: \"collisionobject\"\n"
@@ -107,7 +107,7 @@ embedded_instances {
   "blend_mode: BLEND_MODE_ADD\\n"
   "textures {\\n"
   "  sampler: \\\"texture_sampler\\\"\\n"
-  "  texture: \\\"/energy/energy.atlas\\\"\\n"
+  "  texture: \\\"/barrier/energy.atlas\\\"\\n"
   "}\\n"
   "\"\n"
   "  scale {\n"
@@ -127,7 +127,7 @@ embedded_instances {
   "blend_mode: BLEND_MODE_ADD\\n"
   "textures {\\n"
   "  sampler: \\\"texture_sampler\\\"\\n"
-  "  texture: \\\"/energy/energy.atlas\\\"\\n"
+  "  texture: \\\"/barrier/energy.atlas\\\"\\n"
   "}\\n"
   "\"\n"
   "  scale {\n"
@@ -149,7 +149,7 @@ embedded_instances {
   id: "exit"
   data: "components {\n"
   "  id: \"exit\"\n"
-  "  component: \"/main/exit.script\"\n"
+  "  component: \"/scripts/exit.script\"\n"
   "}\n"
   "embedded_components {\n"
   "  id: \"collisionobject\"\n"

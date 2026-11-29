@@ -6,7 +6,7 @@ emitters {
     z: 0.70710677
     w: 0.70710677
   }
-  tile_source: "/energy/energy.atlas"
+  tile_source: "/barrier/energy.atlas"
   animation: "spark"
   material: "/builtins/materials/particlefx.material"
   blend_mode: BLEND_MODE_ADD

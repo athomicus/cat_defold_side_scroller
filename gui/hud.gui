@@ -1,4 +1,4 @@
-script: "/gui/hud.gui_script"
+script: "/scripts/hud.gui_script"
 fonts {
   name: "always_on_top"
   font: "/builtins/fonts/debug/always_on_top.font"
