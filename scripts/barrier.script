@@ -6,6 +6,7 @@ local GLOW_COLOR = vmath.vector4(0.1, 0.5, 1.0, 0.6)  -- poswiata
 local CORE_COLOR = vmath.vector4(0.8, 1.0, 1.0, 1.0)  -- rdzen
 
 function init(self)
+	sound.play("#generator")
 	self.time = 0
 	particlefx.play("#sparks")
 	-- local pos_player = go.get_position(PLAYER)
@@ -53,4 +54,8 @@ function on_message(self, message_id, message, sender)
 		--pos.x = pos.x - PUSH_BACK
 		--go.set_position(pos)
 	end
+end
+
+function final(self)
+	sound.stop("#generator")
 end

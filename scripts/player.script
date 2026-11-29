@@ -85,17 +85,23 @@ end
 
 function on_input(self, action_id, action)
 	if action_id == LEFT then
+		
 		if action.pressed then
 			self.left = true
+			sound.play("#step")
 		elseif action.released then
 			self.left = false
+			sound.stop("#step")
 		end
 
 	elseif action_id == RIGHT then
+		
 		if action.pressed then
 			self.right = true
+			sound.play("#step")
 		elseif action.released then
 			self.right = false
+			sound.stop("#step")
 		end
 
 	elseif action_id == UP and action.pressed then
@@ -103,6 +109,7 @@ function on_input(self, action_id, action)
 		-- Nie skacze, gdy leci już w górę.
 		if self.grounded and self.velocity.y <= 0 and self.active then
 			self.velocity.y = JUMP_SPEED
+			sound.play("#jump")
 			self.grounded = false
 		end
 	elseif action_id == NEXT_LEVEL_TEMPORARY and action.pressed then
@@ -113,7 +120,7 @@ end
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("hit") then
-		sound.play("#die_sound")
+		sound.play("#voltage")
 		go.set("#sprite", "tint", vmath.vector4(1, 0.3, 0.3, 1))
 		go.animate("#sprite", "tint.w", go.PLAYBACK_LOOP_PINGPONG, 0.2, go.EASING_LINEAR, 0.1)
 		-- puchniecie sprite'a i powrot
@@ -132,10 +139,11 @@ function on_message(self, message_id, message, sender)
 			self.zebatka = true
 		end
 
-		
+		sound.play("#die_sound")	
 		-- po 1 sekundzie wylacz mruganie
 		timer.delay(0.2, false, 
 		function()
+			
 			go.cancel_animations("#sprite", "tint.w")          -- stop petli
 			go.set("#sprite", "tint", vmath.vector4(1, 1, 1, 1)) -- normalny kolor
 
