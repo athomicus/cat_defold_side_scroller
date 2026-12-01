@@ -16,10 +16,10 @@ local FROM_TILE = 1
 local TO_TILE   = 3
 
 -- rozbryzg
-local DROP_COUNT = 40                  -- ile kropli przy jednej śmierci
-local SPEED_MIN  = 80                  -- najwolniejsza kropla (px/s)
-local SPEED_MAX  = 220                 -- najszybsza kropla (px/s)
-local DROP_LIFE  = 0.8                 -- ile sekund żyje kropla
+local DROP_COUNT = 60                  -- ile kropli przy jednej śmierci
+local SPEED_MIN  = 80                 -- najwolniejsza kropla (px/s)
+local SPEED_MAX  = 240               -- najszybsza kropla (px/s)
+local DROP_LIFE  = 1                -- ile sekund żyje kropla
 local MAX_DIST   = 150                 -- kropla dalej niż tyle px od kota znika
 local GRAVITY    = vmath.vector3(0, -900, 0)
 
@@ -27,7 +27,7 @@ local GRAVITY    = vmath.vector3(0, -900, 0)
 local SPLAT_COLOR   = vmath.vector4(0.8, 0.0, 0.0, 1.0)
 local GEAR_RADIUS   = 26               -- promień tarczy zębatki w px (dla 64 px ok. 26)
 local MAX_ON_GEAR   = 30               -- limit plam na jednej zębatce
-local MAX_PER_DEATH = 10                -- ile plam może dać jedna śmierć na jednej zębatce
+local MAX_PER_DEATH = 20                -- ile plam może dać jedna śmierć na jednej zębatce
 
 local GROUPS = { GEAR_GROUP, MAP_GROUP }
 
