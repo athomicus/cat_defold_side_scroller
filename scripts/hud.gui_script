@@ -5,33 +5,22 @@ local function blink(self, times)
 	if times == 0 then
 		gui.set(self.icon_node, "color.w", 1)
 		gui.set(self.deaths_node, "color.w", 1)
-		
 		return
 	end
-	
-	gui.animate(self.icon_node, "color.w", 0, gui.EASING_LINEAR, HALF, 0, 
-		function(self, node)
-			gui.animate(node, "color.w", 1, gui.EASING_LINEAR, HALF, 0, 
-				function(self)
-					blink(self, times - 1)
-				end)
-			end)
 
-	gui.animate(self.deaths_node, "color.w", 0, gui.EASING_LINEAR, HALF, 0, 
-		function(self, node)
-			gui.animate(node, "color.w", 1, gui.EASING_LINEAR, HALF, 0, 
-				function(self)
-					blink(self, times - 1)
-				end)
+	gui.animate(self.deaths_node, "color.w", 0, gui.EASING_LINEAR, HALF, 0, nil)
+
+	gui.animate(self.icon_node, "color.w", 0, gui.EASING_LINEAR, HALF, 0, function(self, node)
+		gui.animate(self.deaths_node, "color.w", 1, gui.EASING_LINEAR, HALF, 0, nil)
+		gui.animate(node, "color.w", 1, gui.EASING_LINEAR, HALF, 0, function(self)
+			blink(self, times - 1)
 		end)
-
-	
+	end)
 end
 
 function init(self)
 	self.deaths_node = gui.get_node("deaths")
 	self.icon_node = gui.get_node("box")
- 
 end
 
 function on_message(self, message_id, message, sender)
