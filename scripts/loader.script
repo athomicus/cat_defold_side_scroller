@@ -1,24 +1,61 @@
+--https://defold.com/assets/crazygames/
 local game_state = require("main.game_state")
 local LEVELS = { "#level1", "#level2","#level3" }   -- id komponentów proxy, po kolei
+
+
+--==================================  CRAZY GAMES BANNER Med ===================
+local function cg_ready()
+	if not crazygames then return false end
+	local env = crazygames.get_environment()
+	return env == "local" or env == "crazygames"
+end
+
+local function with_midgame_ad(self, on_done)
+	local leaving_title = (self.index == 1)  or (self.index == #LEVELS)-- for 1-> true , rest = false
+
+	if leaving_title or not cg_ready() then
+		on_done(self)
+		return
+	end --plansza 1 lub nie ma rekalmy wywolaj przekazywana funkcje on_done
+	crazygames.gameplay_stop()
+	sound.set_group_gain("master", 0)
+	crazygames.show_midgame_ad(function(self, result)
+		sound.set_group_gain("master", 1)
+		on_done(self)
+	end)
+end
+--=============================================================================
 
 function init(self)
 	--print("ADRES LOADERA:", msg.url())
 	msg.post(".", "acquire_input_focus")   -- klawisze muszą przejść przez ładowarkę
 	self.index = 1
 	self.loading = false
-	msg.post(LEVELS[self.index], "async_load")
+	msg.post(LEVELS[self.index], "async_load") --zaladuj plansze
 end
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("proxy_loaded") then
-		msg.post(sender, "enable")         -- plansza wczytana: uruchom ją
+		msg.post(sender, "enable")
 		self.loading = false
+		if cg_ready() then crazygames.gameplay_start() end
 
 	elseif message_id == hash("next_level") then
-		if self.loading then return end    -- ignoruj podwójne dotknięcie
+		if self.loading then return end
 		self.loading = true
-		msg.post(LEVELS[self.index], "unload")
+			with_midgame_ad(self, function(self)
+				msg.post(LEVELS[self.index], "unload")
+			end)
 
+-- 	if message_id == hash("proxy_loaded") then
+-- 		msg.post(sender, "enable")         -- plansza wczytana: uruchom ją
+-- 		self.loading = false
+-- 
+-- 	elseif message_id == hash("next_level") then
+-- 		if self.loading then return end    -- ignoruj podwójne dotknięcie
+-- 		self.loading = true
+-- 		msg.post(LEVELS[self.index], "unload")
+-- 
 	elseif message_id == hash("proxy_unloaded") then
 		
 		self.index = self.index % #LEVELS + 1   -- następna plansza (po ostatniej wraca do 1)
@@ -29,3 +66,7 @@ function on_message(self, message_id, message, sender)
 		
 	end
 end
+
+
+
+

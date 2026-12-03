@@ -1,13 +1,39 @@
-# Welcome to Defold
+## Uruchomienie lokalne (test w przeglądarce)
 
-This project was created from the "empty" project template.
+ 
 
-The settings in ["game.project"](defold://open?path=/game.project) are all the default. A bootstrap empty ["main.collection"](defold://open?path=/main/main.collection) is included.
+### 1. Zbuduj grę
 
-Check out [the documentation pages](https://defold.com/learn) for examples, tutorials, manuals and API docs.
+W edytorze Defold: **Project → Bundle → HTML5 Application…**, 
+**Create Bundle**. Do testów zaznacz **Debug**,
+ foldery (`*_symbols`, `build_input`) nie są potrzebne do uruchomienia.
 
-If you run into trouble, help is available in [our forum](https://forum.defold.com).
+### 2. Uruchom serwer
 
-Happy Defolding!
+ 
+ Terminal
+
+**Linux / macOS**
+
+```bash
+cd sciezka do builda
+python3 -m http.server 8000
+```
+
+**Windows (PowerShell lub cmd)**
+
+```bat
+cd sciezka do builda
+py -m http.server 8000
+```
+
+Jeśli `py` nie działa, użyj `python -m http.server 8000`.
+
+Zatrzymanie serwera: `Ctrl + C`.
+
+### 3. Otwórz grę
+
+W przeglądarce  : http://localhost:8000
+
 
 ---
