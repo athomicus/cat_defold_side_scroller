@@ -28,3 +28,6 @@ dependencies#1 = https://github.com/defold/extension-crazygames/archive/refs/tag
 [sprite]
 max_count = 1024
 
+[tilemap]
+max_tile_count = 4096
+
