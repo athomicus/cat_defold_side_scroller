@@ -13,7 +13,7 @@ end
 
 
 function move_over(self,move_to_x)
-	go.animate(".", "position.x", go.PLAYBACK_ONCE_FORWARD, move_to_x, go.EASING_OUTCUBIC, 1.3, 0,
+	go.animate(".", "position.x", go.PLAYBACK_ONCE_FORWARD, move_to_x, go.EASING_OUTCUBIC, 0.8, 0,
 	function() set_state(self,STATE.WAIT) end)
 end
 
@@ -24,7 +24,7 @@ function set_state(self,state)
 		local player_x = player_pos.x
 		move_over(self, player_x)
 	elseif (self.state == STATE.WAIT) then
-		timer.delay(0.5, false, function() set_state(self, STATE.ATTACK) end)
+		timer.delay(0.1, false, function() set_state(self, STATE.ATTACK) end)
 	elseif (self.state == STATE.ATTACK) then
 		boss_attack(self)
 
@@ -42,9 +42,11 @@ function update(self, dt)
 end
 
 function on_message(self, message_id, message, sender)
-	if message_id == hash("trigger_response") and self.state == STATE.ATTACK then
-		if message.other_group == hash("brick") or 
-		message.other_group == hash("player")  and message.enter then
+	if message_id == hash("trigger_response") and message.enter and self.state == STATE.ATTACK then
+		if message.other_group == hash("brick")  then
+			go.delete(message.other_id) --skasuj obiekt other-id tu bedzie cegla
+			set_state(self, STATE.BACK)
+		elseif message.other_group == hash("player") then
 			set_state(self, STATE.BACK)
 		end
 	end
@@ -57,7 +59,9 @@ end
 
 function boss_back(self)
 	local move_to_y = 480
-	go.animate(".", "position.y", go.PLAYBACK_ONCE_FORWARD, move_to_y, go.EASING_OUTCUBIC, 1.3, 0,
-	function() set_state(self,STATE.MOVE) end)
+	go.animate(".", "position.y", go.PLAYBACK_ONCE_FORWARD, move_to_y, go.EASING_INCUBIC, 1.3, 0,
+	function() set_state(self, STATE.MOVE) end)
+	-- go.animate(".", "position.y", go.PLAYBACK_ONCE_FORWARD, move_to_y, go.EASING_OUTCUBIC, 1.3, 0,
+	-- function() set_state(self,STATE.MOVE) end)
 end
 
