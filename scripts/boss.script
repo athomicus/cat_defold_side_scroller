@@ -1,0 +1,63 @@
+
+local ATTACK_SPEED = 600
+local STATE = {
+	MOVE = "move_over_player",
+	WAIT = "wait_moment",
+	ATTACK = "attack_player",
+	BACK = "back_to_position",
+}
+
+function init(self)
+		set_state(self,STATE.MOVE) 
+end
+
+
+function move_over(self,move_to_x)
+	go.animate(".", "position.x", go.PLAYBACK_ONCE_FORWARD, move_to_x, go.EASING_OUTCUBIC, 1.3, 0,
+	function() set_state(self,STATE.WAIT) end)
+end
+
+function set_state(self,state)
+	self.state = state
+	if (self.state == STATE.MOVE) then
+		local player_pos = go.get_position("/player")
+		local player_x = player_pos.x
+		move_over(self, player_x)
+	elseif (self.state == STATE.WAIT) then
+		timer.delay(0.5, false, function() set_state(self, STATE.ATTACK) end)
+	elseif (self.state == STATE.ATTACK) then
+		boss_attack(self)
+
+	elseif (self.state == STATE.BACK) then
+		boss_back(self)
+	end
+end
+
+function update(self, dt)
+	if self.state == STATE.ATTACK then
+		local pos = go.get_position()
+		pos.y = pos.y - ATTACK_SPEED * dt
+		go.set_position(pos)
+	end
+end
+
+function on_message(self, message_id, message, sender)
+	if message_id == hash("trigger_response") and self.state == STATE.ATTACK then
+		if message.other_group == hash("brick") or 
+		message.other_group == hash("player")  and message.enter then
+			set_state(self, STATE.BACK)
+		end
+	end
+end
+
+function boss_attack(self)
+
+end
+
+
+function boss_back(self)
+	local move_to_y = 480
+	go.animate(".", "position.y", go.PLAYBACK_ONCE_FORWARD, move_to_y, go.EASING_OUTCUBIC, 1.3, 0,
+	function() set_state(self,STATE.MOVE) end)
+end
+

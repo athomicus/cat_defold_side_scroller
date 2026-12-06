@@ -36,7 +36,7 @@ instances {
   id: "brick28"
   prototype: "/assets/brick.go"
   position {
-    x: 586.0
+    x: 585.0
     y: 207.0
   }
 }
@@ -60,7 +60,7 @@ instances {
   id: "brick19"
   prototype: "/assets/brick.go"
   position {
-    x: 904.0
+    x: 903.0
     y: 207.0
   }
 }
@@ -68,7 +68,7 @@ instances {
   id: "brick25"
   prototype: "/assets/brick.go"
   position {
-    x: 618.0
+    x: 617.0
     y: 207.0
   }
 }
@@ -84,7 +84,7 @@ instances {
   id: "brick20"
   prototype: "/assets/brick.go"
   position {
-    x: 777.0
+    x: 776.0
     y: 207.0
   }
 }
@@ -100,7 +100,7 @@ instances {
   id: "brick22"
   prototype: "/assets/brick.go"
   position {
-    x: 681.0
+    x: 680.0
     y: 207.0
   }
 }
@@ -108,7 +108,7 @@ instances {
   id: "brick23"
   prototype: "/assets/brick.go"
   position {
-    x: 713.0
+    x: 712.0
     y: 207.0
   }
 }
@@ -148,7 +148,7 @@ instances {
   id: "brick27"
   prototype: "/assets/brick.go"
   position {
-    x: 554.0
+    x: 553.0
     y: 207.0
   }
 }
@@ -156,7 +156,7 @@ instances {
   id: "brick29"
   prototype: "/assets/brick.go"
   position {
-    x: 745.0
+    x: 744.0
     y: 207.0
   }
 }
@@ -164,7 +164,7 @@ instances {
   id: "brick26"
   prototype: "/assets/brick.go"
   position {
-    x: 522.0
+    x: 521.0
     y: 207.0
   }
 }
@@ -172,7 +172,7 @@ instances {
   id: "brick18"
   prototype: "/assets/brick.go"
   position {
-    x: 649.0
+    x: 648.0
     y: 207.0
   }
 }
@@ -180,7 +180,7 @@ instances {
   id: "brick21"
   prototype: "/assets/brick.go"
   position {
-    x: 936.0
+    x: 935.0
     y: 207.0
   }
 }
@@ -188,7 +188,7 @@ instances {
   id: "brick24"
   prototype: "/assets/brick.go"
   position {
-    x: 873.0
+    x: 872.0
     y: 207.0
   }
 }
@@ -196,7 +196,7 @@ instances {
   id: "brick30"
   prototype: "/assets/brick.go"
   position {
-    x: 809.0
+    x: 808.0
     y: 207.0
   }
 }
@@ -236,7 +236,7 @@ instances {
   id: "brick17"
   prototype: "/assets/brick.go"
   position {
-    x: 841.0
+    x: 840.0
     y: 207.0
   }
 }
@@ -252,7 +252,7 @@ instances {
   id: "brick31"
   prototype: "/assets/brick.go"
   position {
-    x: 968.0
+    x: 967.0
     y: 207.0
   }
 }
@@ -260,7 +260,7 @@ instances {
   id: "brick16"
   prototype: "/assets/brick.go"
   position {
-    x: 489.0
+    x: 967.0
     y: 207.0
   }
 }
@@ -268,7 +268,7 @@ instances {
   id: "brick32"
   prototype: "/assets/brick.go"
   position {
-    x: 330.0
+    x: 138.0
     y: 207.0
   }
 }
@@ -276,7 +276,7 @@ instances {
   id: "brick33"
   prototype: "/assets/brick.go"
   position {
-    x: 138.0
+    x: 521.0
     y: 207.0
   }
 }
@@ -284,7 +284,7 @@ instances {
   id: "brick34"
   prototype: "/assets/brick.go"
   position {
-    x: 586.0
+    x: 489.0
     y: 207.0
   }
 }
@@ -292,7 +292,7 @@ instances {
   id: "brick35"
   prototype: "/assets/brick.go"
   position {
-    x: 393.0
+    x: 457.0
     y: 207.0
   }
 }
@@ -300,7 +300,7 @@ instances {
   id: "brick36"
   prototype: "/assets/brick.go"
   position {
-    x: 266.0
+    x: 648.0
     y: 207.0
   }
 }
@@ -308,7 +308,7 @@ instances {
   id: "brick37"
   prototype: "/assets/brick.go"
   position {
-    x: 904.0
+    x: 553.0
     y: 207.0
   }
 }
@@ -316,7 +316,7 @@ instances {
   id: "brick38"
   prototype: "/assets/brick.go"
   position {
-    x: 618.0
+    x: 75.0
     y: 207.0
   }
 }
@@ -324,7 +324,7 @@ instances {
   id: "brick39"
   prototype: "/assets/brick.go"
   position {
-    x: 425.0
+    x: 712.0
     y: 207.0
   }
 }
@@ -332,7 +332,7 @@ instances {
   id: "brick40"
   prototype: "/assets/brick.go"
   position {
-    x: 777.0
+    x: 935.0
     y: 207.0
   }
 }
@@ -340,7 +340,7 @@ instances {
   id: "brick41"
   prototype: "/assets/brick.go"
   position {
-    x: 170.0
+    x: 840.0
     y: 207.0
   }
 }
@@ -348,7 +348,7 @@ instances {
   id: "brick42"
   prototype: "/assets/brick.go"
   position {
-    x: 681.0
+    x: 393.0
     y: 207.0
   }
 }
@@ -356,7 +356,7 @@ instances {
   id: "brick43"
   prototype: "/assets/brick.go"
   position {
-    x: 713.0
+    x: 744.0
     y: 207.0
   }
 }
@@ -364,7 +364,7 @@ instances {
   id: "brick44"
   prototype: "/assets/brick.go"
   position {
-    x: 202.0
+    x: 617.0
     y: 207.0
   }
 }
@@ -372,7 +372,7 @@ instances {
   id: "brick45"
   prototype: "/assets/brick.go"
   position {
-    x: 362.0
+    x: 680.0
     y: 207.0
   }
 }
@@ -380,7 +380,7 @@ instances {
   id: "brick46"
   prototype: "/assets/brick.go"
   position {
-    x: 107.0
+    x: 903.0
     y: 207.0
   }
 }
@@ -396,7 +396,7 @@ instances {
   id: "brick48"
   prototype: "/assets/brick.go"
   position {
-    x: 554.0
+    x: 43.0
     y: 207.0
   }
 }
@@ -404,7 +404,7 @@ instances {
   id: "brick49"
   prototype: "/assets/brick.go"
   position {
-    x: 745.0
+    x: 776.0
     y: 207.0
   }
 }
@@ -412,7 +412,7 @@ instances {
   id: "brick50"
   prototype: "/assets/brick.go"
   position {
-    x: 522.0
+    x: 330.0
     y: 207.0
   }
 }
@@ -420,7 +420,7 @@ instances {
   id: "brick51"
   prototype: "/assets/brick.go"
   position {
-    x: 649.0
+    x: 362.0
     y: 207.0
   }
 }
@@ -428,7 +428,7 @@ instances {
   id: "brick52"
   prototype: "/assets/brick.go"
   position {
-    x: 936.0
+    x: 234.0
     y: 207.0
   }
 }
@@ -436,7 +436,7 @@ instances {
   id: "brick53"
   prototype: "/assets/brick.go"
   position {
-    x: 873.0
+    x: 298.0
     y: 207.0
   }
 }
@@ -444,7 +444,7 @@ instances {
   id: "brick54"
   prototype: "/assets/brick.go"
   position {
-    x: 809.0
+    x: 585.0
     y: 207.0
   }
 }
@@ -452,7 +452,7 @@ instances {
   id: "brick55"
   prototype: "/assets/brick.go"
   position {
-    x: 43.0
+    x: 170.0
     y: 207.0
   }
 }
@@ -460,7 +460,7 @@ instances {
   id: "brick56"
   prototype: "/assets/brick.go"
   position {
-    x: 75.0
+    x: 202.0
     y: 207.0
   }
 }
@@ -468,7 +468,7 @@ instances {
   id: "brick57"
   prototype: "/assets/brick.go"
   position {
-    x: 234.0
+    x: 872.0
     y: 207.0
   }
 }
@@ -476,7 +476,7 @@ instances {
   id: "brick58"
   prototype: "/assets/brick.go"
   position {
-    x: 298.0
+    x: 808.0
     y: 207.0
   }
 }
@@ -484,7 +484,7 @@ instances {
   id: "brick59"
   prototype: "/assets/brick.go"
   position {
-    x: 841.0
+    x: 107.0
     y: 207.0
   }
 }
@@ -492,7 +492,7 @@ instances {
   id: "brick60"
   prototype: "/assets/brick.go"
   position {
-    x: 457.0
+    x: 425.0
     y: 207.0
   }
 }
@@ -500,7 +500,7 @@ instances {
   id: "brick61"
   prototype: "/assets/brick.go"
   position {
-    x: 968.0
+    x: 266.0
     y: 207.0
   }
 }
@@ -508,7 +508,7 @@ instances {
   id: "brick62"
   prototype: "/assets/brick.go"
   position {
-    x: 489.0
+    x: 967.0
     y: 207.0
   }
 }
@@ -516,7 +516,7 @@ instances {
   id: "brick63"
   prototype: "/assets/brick.go"
   position {
-    x: 330.0
+    x: 138.0
     y: 207.0
   }
 }
@@ -524,7 +524,7 @@ instances {
   id: "brick64"
   prototype: "/assets/brick.go"
   position {
-    x: 138.0
+    x: 521.0
     y: 207.0
   }
 }
@@ -532,7 +532,7 @@ instances {
   id: "brick65"
   prototype: "/assets/brick.go"
   position {
-    x: 586.0
+    x: 489.0
     y: 207.0
   }
 }
@@ -540,7 +540,7 @@ instances {
   id: "brick66"
   prototype: "/assets/brick.go"
   position {
-    x: 393.0
+    x: 457.0
     y: 207.0
   }
 }
@@ -548,7 +548,7 @@ instances {
   id: "brick67"
   prototype: "/assets/brick.go"
   position {
-    x: 266.0
+    x: 648.0
     y: 207.0
   }
 }
@@ -556,7 +556,7 @@ instances {
   id: "brick68"
   prototype: "/assets/brick.go"
   position {
-    x: 904.0
+    x: 553.0
     y: 207.0
   }
 }
@@ -564,7 +564,7 @@ instances {
   id: "brick69"
   prototype: "/assets/brick.go"
   position {
-    x: 618.0
+    x: 75.0
     y: 207.0
   }
 }
@@ -572,7 +572,7 @@ instances {
   id: "brick70"
   prototype: "/assets/brick.go"
   position {
-    x: 425.0
+    x: 712.0
     y: 207.0
   }
 }
@@ -580,7 +580,7 @@ instances {
   id: "brick71"
   prototype: "/assets/brick.go"
   position {
-    x: 777.0
+    x: 935.0
     y: 207.0
   }
 }
@@ -588,7 +588,7 @@ instances {
   id: "brick72"
   prototype: "/assets/brick.go"
   position {
-    x: 170.0
+    x: 840.0
     y: 207.0
   }
 }
@@ -596,7 +596,7 @@ instances {
   id: "brick73"
   prototype: "/assets/brick.go"
   position {
-    x: 681.0
+    x: 393.0
     y: 207.0
   }
 }
@@ -604,7 +604,7 @@ instances {
   id: "brick74"
   prototype: "/assets/brick.go"
   position {
-    x: 713.0
+    x: 744.0
     y: 207.0
   }
 }
@@ -612,7 +612,7 @@ instances {
   id: "brick75"
   prototype: "/assets/brick.go"
   position {
-    x: 202.0
+    x: 617.0
     y: 207.0
   }
 }
@@ -620,7 +620,7 @@ instances {
   id: "brick76"
   prototype: "/assets/brick.go"
   position {
-    x: 362.0
+    x: 680.0
     y: 207.0
   }
 }
@@ -628,7 +628,7 @@ instances {
   id: "brick77"
   prototype: "/assets/brick.go"
   position {
-    x: 107.0
+    x: 903.0
     y: 207.0
   }
 }
@@ -644,7 +644,7 @@ instances {
   id: "brick79"
   prototype: "/assets/brick.go"
   position {
-    x: 554.0
+    x: 43.0
     y: 207.0
   }
 }
@@ -652,7 +652,7 @@ instances {
   id: "brick80"
   prototype: "/assets/brick.go"
   position {
-    x: 745.0
+    x: 776.0
     y: 207.0
   }
 }
@@ -660,7 +660,7 @@ instances {
   id: "brick81"
   prototype: "/assets/brick.go"
   position {
-    x: 522.0
+    x: 330.0
     y: 207.0
   }
 }
@@ -668,7 +668,7 @@ instances {
   id: "brick82"
   prototype: "/assets/brick.go"
   position {
-    x: 649.0
+    x: 362.0
     y: 207.0
   }
 }
@@ -676,7 +676,7 @@ instances {
   id: "brick83"
   prototype: "/assets/brick.go"
   position {
-    x: 936.0
+    x: 234.0
     y: 207.0
   }
 }
@@ -684,7 +684,7 @@ instances {
   id: "brick84"
   prototype: "/assets/brick.go"
   position {
-    x: 873.0
+    x: 298.0
     y: 207.0
   }
 }
@@ -692,7 +692,7 @@ instances {
   id: "brick85"
   prototype: "/assets/brick.go"
   position {
-    x: 809.0
+    x: 585.0
     y: 207.0
   }
 }
@@ -700,7 +700,7 @@ instances {
   id: "brick86"
   prototype: "/assets/brick.go"
   position {
-    x: 43.0
+    x: 170.0
     y: 207.0
   }
 }
@@ -708,7 +708,7 @@ instances {
   id: "brick87"
   prototype: "/assets/brick.go"
   position {
-    x: 75.0
+    x: 202.0
     y: 207.0
   }
 }
@@ -716,7 +716,7 @@ instances {
   id: "brick88"
   prototype: "/assets/brick.go"
   position {
-    x: 234.0
+    x: 872.0
     y: 207.0
   }
 }
@@ -724,7 +724,7 @@ instances {
   id: "brick89"
   prototype: "/assets/brick.go"
   position {
-    x: 298.0
+    x: 808.0
     y: 207.0
   }
 }
@@ -732,7 +732,7 @@ instances {
   id: "brick90"
   prototype: "/assets/brick.go"
   position {
-    x: 841.0
+    x: 107.0
     y: 207.0
   }
 }
@@ -740,7 +740,7 @@ instances {
   id: "brick91"
   prototype: "/assets/brick.go"
   position {
-    x: 457.0
+    x: 425.0
     y: 207.0
   }
 }
@@ -748,7 +748,7 @@ instances {
   id: "brick92"
   prototype: "/assets/brick.go"
   position {
-    x: 968.0
+    x: 266.0
     y: 207.0
   }
 }
@@ -756,7 +756,7 @@ instances {
   id: "brick93"
   prototype: "/assets/brick.go"
   position {
-    x: 489.0
+    x: 967.0
     y: 207.0
   }
 }
@@ -764,7 +764,7 @@ instances {
   id: "brick94"
   prototype: "/assets/brick.go"
   position {
-    x: 330.0
+    x: 138.0
     y: 207.0
   }
 }
@@ -772,7 +772,7 @@ instances {
   id: "brick95"
   prototype: "/assets/brick.go"
   position {
-    x: 138.0
+    x: 521.0
     y: 207.0
   }
 }
@@ -780,7 +780,7 @@ instances {
   id: "brick96"
   prototype: "/assets/brick.go"
   position {
-    x: 586.0
+    x: 489.0
     y: 207.0
   }
 }
@@ -788,7 +788,7 @@ instances {
   id: "brick97"
   prototype: "/assets/brick.go"
   position {
-    x: 393.0
+    x: 457.0
     y: 207.0
   }
 }
@@ -796,7 +796,7 @@ instances {
   id: "brick98"
   prototype: "/assets/brick.go"
   position {
-    x: 266.0
+    x: 648.0
     y: 207.0
   }
 }
@@ -804,7 +804,7 @@ instances {
   id: "brick99"
   prototype: "/assets/brick.go"
   position {
-    x: 904.0
+    x: 553.0
     y: 207.0
   }
 }
@@ -812,7 +812,7 @@ instances {
   id: "brick100"
   prototype: "/assets/brick.go"
   position {
-    x: 618.0
+    x: 75.0
     y: 207.0
   }
 }
@@ -820,7 +820,7 @@ instances {
   id: "brick101"
   prototype: "/assets/brick.go"
   position {
-    x: 425.0
+    x: 712.0
     y: 207.0
   }
 }
@@ -828,7 +828,7 @@ instances {
   id: "brick102"
   prototype: "/assets/brick.go"
   position {
-    x: 777.0
+    x: 935.0
     y: 207.0
   }
 }
@@ -836,7 +836,7 @@ instances {
   id: "brick103"
   prototype: "/assets/brick.go"
   position {
-    x: 170.0
+    x: 840.0
     y: 207.0
   }
 }
@@ -844,7 +844,7 @@ instances {
   id: "brick104"
   prototype: "/assets/brick.go"
   position {
-    x: 681.0
+    x: 393.0
     y: 207.0
   }
 }
@@ -852,7 +852,7 @@ instances {
   id: "brick105"
   prototype: "/assets/brick.go"
   position {
-    x: 713.0
+    x: 744.0
     y: 207.0
   }
 }
@@ -860,7 +860,7 @@ instances {
   id: "brick106"
   prototype: "/assets/brick.go"
   position {
-    x: 202.0
+    x: 617.0
     y: 207.0
   }
 }
@@ -868,7 +868,7 @@ instances {
   id: "brick107"
   prototype: "/assets/brick.go"
   position {
-    x: 362.0
+    x: 680.0
     y: 207.0
   }
 }
@@ -876,7 +876,7 @@ instances {
   id: "brick108"
   prototype: "/assets/brick.go"
   position {
-    x: 107.0
+    x: 903.0
     y: 207.0
   }
 }
@@ -892,7 +892,7 @@ instances {
   id: "brick110"
   prototype: "/assets/brick.go"
   position {
-    x: 554.0
+    x: 43.0
     y: 207.0
   }
 }
@@ -900,7 +900,7 @@ instances {
   id: "brick111"
   prototype: "/assets/brick.go"
   position {
-    x: 745.0
+    x: 776.0
     y: 207.0
   }
 }
@@ -908,7 +908,7 @@ instances {
   id: "brick112"
   prototype: "/assets/brick.go"
   position {
-    x: 522.0
+    x: 330.0
     y: 207.0
   }
 }
@@ -916,7 +916,7 @@ instances {
   id: "brick113"
   prototype: "/assets/brick.go"
   position {
-    x: 649.0
+    x: 362.0
     y: 207.0
   }
 }
@@ -924,7 +924,7 @@ instances {
   id: "brick114"
   prototype: "/assets/brick.go"
   position {
-    x: 936.0
+    x: 234.0
     y: 207.0
   }
 }
@@ -932,7 +932,7 @@ instances {
   id: "brick115"
   prototype: "/assets/brick.go"
   position {
-    x: 873.0
+    x: 298.0
     y: 207.0
   }
 }
@@ -940,7 +940,7 @@ instances {
   id: "brick116"
   prototype: "/assets/brick.go"
   position {
-    x: 809.0
+    x: 585.0
     y: 207.0
   }
 }
@@ -948,7 +948,7 @@ instances {
   id: "brick117"
   prototype: "/assets/brick.go"
   position {
-    x: 43.0
+    x: 170.0
     y: 207.0
   }
 }
@@ -956,7 +956,7 @@ instances {
   id: "brick118"
   prototype: "/assets/brick.go"
   position {
-    x: 75.0
+    x: 202.0
     y: 207.0
   }
 }
@@ -964,7 +964,7 @@ instances {
   id: "brick119"
   prototype: "/assets/brick.go"
   position {
-    x: 234.0
+    x: 872.0
     y: 207.0
   }
 }
@@ -972,7 +972,7 @@ instances {
   id: "brick120"
   prototype: "/assets/brick.go"
   position {
-    x: 298.0
+    x: 808.0
     y: 207.0
   }
 }
@@ -980,7 +980,7 @@ instances {
   id: "brick121"
   prototype: "/assets/brick.go"
   position {
-    x: 841.0
+    x: 107.0
     y: 207.0
   }
 }
@@ -988,7 +988,7 @@ instances {
   id: "brick122"
   prototype: "/assets/brick.go"
   position {
-    x: 457.0
+    x: 425.0
     y: 207.0
   }
 }
@@ -996,7 +996,7 @@ instances {
   id: "brick123"
   prototype: "/assets/brick.go"
   position {
-    x: 968.0
+    x: 266.0
     y: 207.0
   }
 }
@@ -1004,7 +1004,7 @@ instances {
   id: "brick124"
   prototype: "/assets/brick.go"
   position {
-    x: 489.0
+    x: 967.0
     y: 207.0
   }
 }
@@ -1012,7 +1012,7 @@ instances {
   id: "brick125"
   prototype: "/assets/brick.go"
   position {
-    x: 330.0
+    x: 138.0
     y: 207.0
   }
 }
@@ -1020,7 +1020,7 @@ instances {
   id: "brick126"
   prototype: "/assets/brick.go"
   position {
-    x: 138.0
+    x: 521.0
     y: 207.0
   }
 }
@@ -1028,7 +1028,7 @@ instances {
   id: "brick127"
   prototype: "/assets/brick.go"
   position {
-    x: 586.0
+    x: 489.0
     y: 207.0
   }
 }
@@ -1036,7 +1036,7 @@ instances {
   id: "brick128"
   prototype: "/assets/brick.go"
   position {
-    x: 393.0
+    x: 457.0
     y: 207.0
   }
 }
@@ -1044,7 +1044,7 @@ instances {
   id: "brick129"
   prototype: "/assets/brick.go"
   position {
-    x: 266.0
+    x: 648.0
     y: 207.0
   }
 }
@@ -1052,7 +1052,7 @@ instances {
   id: "brick130"
   prototype: "/assets/brick.go"
   position {
-    x: 904.0
+    x: 553.0
     y: 207.0
   }
 }
@@ -1060,7 +1060,7 @@ instances {
   id: "brick131"
   prototype: "/assets/brick.go"
   position {
-    x: 618.0
+    x: 75.0
     y: 207.0
   }
 }
@@ -1068,7 +1068,7 @@ instances {
   id: "brick132"
   prototype: "/assets/brick.go"
   position {
-    x: 425.0
+    x: 712.0
     y: 207.0
   }
 }
@@ -1076,7 +1076,7 @@ instances {
   id: "brick133"
   prototype: "/assets/brick.go"
   position {
-    x: 777.0
+    x: 935.0
     y: 207.0
   }
 }
@@ -1084,7 +1084,7 @@ instances {
   id: "brick134"
   prototype: "/assets/brick.go"
   position {
-    x: 170.0
+    x: 840.0
     y: 207.0
   }
 }
@@ -1092,7 +1092,7 @@ instances {
   id: "brick135"
   prototype: "/assets/brick.go"
   position {
-    x: 681.0
+    x: 393.0
     y: 207.0
   }
 }
@@ -1100,7 +1100,7 @@ instances {
   id: "brick136"
   prototype: "/assets/brick.go"
   position {
-    x: 713.0
+    x: 744.0
     y: 207.0
   }
 }
@@ -1108,7 +1108,7 @@ instances {
   id: "brick137"
   prototype: "/assets/brick.go"
   position {
-    x: 202.0
+    x: 617.0
     y: 207.0
   }
 }
@@ -1116,7 +1116,7 @@ instances {
   id: "brick138"
   prototype: "/assets/brick.go"
   position {
-    x: 362.0
+    x: 680.0
     y: 207.0
   }
 }
@@ -1124,7 +1124,7 @@ instances {
   id: "brick139"
   prototype: "/assets/brick.go"
   position {
-    x: 107.0
+    x: 903.0
     y: 207.0
   }
 }
@@ -1140,7 +1140,7 @@ instances {
   id: "brick141"
   prototype: "/assets/brick.go"
   position {
-    x: 554.0
+    x: 43.0
     y: 207.0
   }
 }
@@ -1148,7 +1148,7 @@ instances {
   id: "brick142"
   prototype: "/assets/brick.go"
   position {
-    x: 745.0
+    x: 776.0
     y: 207.0
   }
 }
@@ -1156,7 +1156,7 @@ instances {
   id: "brick143"
   prototype: "/assets/brick.go"
   position {
-    x: 522.0
+    x: 330.0
     y: 207.0
   }
 }
@@ -1164,7 +1164,7 @@ instances {
   id: "brick144"
   prototype: "/assets/brick.go"
   position {
-    x: 649.0
+    x: 362.0
     y: 207.0
   }
 }
@@ -1172,7 +1172,7 @@ instances {
   id: "brick145"
   prototype: "/assets/brick.go"
   position {
-    x: 936.0
+    x: 234.0
     y: 207.0
   }
 }
@@ -1180,7 +1180,7 @@ instances {
   id: "brick146"
   prototype: "/assets/brick.go"
   position {
-    x: 873.0
+    x: 298.0
     y: 207.0
   }
 }
@@ -1188,7 +1188,7 @@ instances {
   id: "brick147"
   prototype: "/assets/brick.go"
   position {
-    x: 809.0
+    x: 585.0
     y: 207.0
   }
 }
@@ -1196,7 +1196,7 @@ instances {
   id: "brick148"
   prototype: "/assets/brick.go"
   position {
-    x: 43.0
+    x: 170.0
     y: 207.0
   }
 }
@@ -1204,7 +1204,7 @@ instances {
   id: "brick149"
   prototype: "/assets/brick.go"
   position {
-    x: 75.0
+    x: 202.0
     y: 207.0
   }
 }
@@ -1212,7 +1212,7 @@ instances {
   id: "brick150"
   prototype: "/assets/brick.go"
   position {
-    x: 234.0
+    x: 872.0
     y: 207.0
   }
 }
@@ -1220,7 +1220,7 @@ instances {
   id: "brick151"
   prototype: "/assets/brick.go"
   position {
-    x: 298.0
+    x: 808.0
     y: 207.0
   }
 }
@@ -1228,7 +1228,7 @@ instances {
   id: "brick152"
   prototype: "/assets/brick.go"
   position {
-    x: 841.0
+    x: 107.0
     y: 207.0
   }
 }
@@ -1236,7 +1236,7 @@ instances {
   id: "brick153"
   prototype: "/assets/brick.go"
   position {
-    x: 457.0
+    x: 425.0
     y: 207.0
   }
 }
@@ -1244,7 +1244,7 @@ instances {
   id: "brick154"
   prototype: "/assets/brick.go"
   position {
-    x: 968.0
+    x: 266.0
     y: 207.0
   }
 }
@@ -1252,7 +1252,7 @@ instances {
   id: "brick155"
   prototype: "/assets/brick.go"
   position {
-    x: 489.0
+    x: 967.0
     y: 207.0
   }
 }
@@ -1260,7 +1260,7 @@ instances {
   id: "brick156"
   prototype: "/assets/brick.go"
   position {
-    x: 330.0
+    x: 138.0
     y: 207.0
   }
 }
@@ -1268,7 +1268,7 @@ instances {
   id: "brick157"
   prototype: "/assets/brick.go"
   position {
-    x: 138.0
+    x: 521.0
     y: 207.0
   }
 }
@@ -1276,7 +1276,7 @@ instances {
   id: "brick158"
   prototype: "/assets/brick.go"
   position {
-    x: 586.0
+    x: 489.0
     y: 207.0
   }
 }
@@ -1284,7 +1284,7 @@ instances {
   id: "brick159"
   prototype: "/assets/brick.go"
   position {
-    x: 393.0
+    x: 457.0
     y: 207.0
   }
 }
@@ -1292,7 +1292,7 @@ instances {
   id: "brick160"
   prototype: "/assets/brick.go"
   position {
-    x: 266.0
+    x: 648.0
     y: 207.0
   }
 }
@@ -1300,7 +1300,7 @@ instances {
   id: "brick161"
   prototype: "/assets/brick.go"
   position {
-    x: 904.0
+    x: 553.0
     y: 207.0
   }
 }
@@ -1308,7 +1308,7 @@ instances {
   id: "brick162"
   prototype: "/assets/brick.go"
   position {
-    x: 618.0
+    x: 75.0
     y: 207.0
   }
 }
@@ -1316,7 +1316,7 @@ instances {
   id: "brick163"
   prototype: "/assets/brick.go"
   position {
-    x: 425.0
+    x: 712.0
     y: 207.0
   }
 }
@@ -1324,7 +1324,7 @@ instances {
   id: "brick164"
   prototype: "/assets/brick.go"
   position {
-    x: 777.0
+    x: 935.0
     y: 207.0
   }
 }
@@ -1332,7 +1332,7 @@ instances {
   id: "brick165"
   prototype: "/assets/brick.go"
   position {
-    x: 170.0
+    x: 840.0
     y: 207.0
   }
 }
@@ -1340,7 +1340,7 @@ instances {
   id: "brick166"
   prototype: "/assets/brick.go"
   position {
-    x: 681.0
+    x: 393.0
     y: 207.0
   }
 }
@@ -1348,7 +1348,7 @@ instances {
   id: "brick167"
   prototype: "/assets/brick.go"
   position {
-    x: 713.0
+    x: 744.0
     y: 207.0
   }
 }
@@ -1356,7 +1356,7 @@ instances {
   id: "brick168"
   prototype: "/assets/brick.go"
   position {
-    x: 202.0
+    x: 617.0
     y: 207.0
   }
 }
@@ -1364,7 +1364,7 @@ instances {
   id: "brick169"
   prototype: "/assets/brick.go"
   position {
-    x: 362.0
+    x: 680.0
     y: 207.0
   }
 }
@@ -1372,7 +1372,7 @@ instances {
   id: "brick170"
   prototype: "/assets/brick.go"
   position {
-    x: 107.0
+    x: 903.0
     y: 207.0
   }
 }
@@ -1388,7 +1388,7 @@ instances {
   id: "brick172"
   prototype: "/assets/brick.go"
   position {
-    x: 554.0
+    x: 43.0
     y: 207.0
   }
 }
@@ -1396,7 +1396,7 @@ instances {
   id: "brick173"
   prototype: "/assets/brick.go"
   position {
-    x: 745.0
+    x: 776.0
     y: 207.0
   }
 }
@@ -1404,7 +1404,7 @@ instances {
   id: "brick174"
   prototype: "/assets/brick.go"
   position {
-    x: 522.0
+    x: 330.0
     y: 207.0
   }
 }
@@ -1412,7 +1412,7 @@ instances {
   id: "brick175"
   prototype: "/assets/brick.go"
   position {
-    x: 649.0
+    x: 362.0
     y: 207.0
   }
 }
@@ -1420,7 +1420,7 @@ instances {
   id: "brick176"
   prototype: "/assets/brick.go"
   position {
-    x: 936.0
+    x: 234.0
     y: 207.0
   }
 }
@@ -1428,7 +1428,7 @@ instances {
   id: "brick177"
   prototype: "/assets/brick.go"
   position {
-    x: 873.0
+    x: 298.0
     y: 207.0
   }
 }
@@ -1436,7 +1436,7 @@ instances {
   id: "brick178"
   prototype: "/assets/brick.go"
   position {
-    x: 809.0
+    x: 585.0
     y: 207.0
   }
 }
@@ -1444,7 +1444,7 @@ instances {
   id: "brick179"
   prototype: "/assets/brick.go"
   position {
-    x: 43.0
+    x: 170.0
     y: 207.0
   }
 }
@@ -1452,7 +1452,7 @@ instances {
   id: "brick180"
   prototype: "/assets/brick.go"
   position {
-    x: 75.0
+    x: 202.0
     y: 207.0
   }
 }
@@ -1460,7 +1460,7 @@ instances {
   id: "brick181"
   prototype: "/assets/brick.go"
   position {
-    x: 234.0
+    x: 872.0
     y: 207.0
   }
 }
@@ -1468,7 +1468,7 @@ instances {
   id: "brick182"
   prototype: "/assets/brick.go"
   position {
-    x: 298.0
+    x: 808.0
     y: 207.0
   }
 }
@@ -1476,7 +1476,7 @@ instances {
   id: "brick183"
   prototype: "/assets/brick.go"
   position {
-    x: 841.0
+    x: 107.0
     y: 207.0
   }
 }
@@ -1484,7 +1484,7 @@ instances {
   id: "brick184"
   prototype: "/assets/brick.go"
   position {
-    x: 457.0
+    x: 425.0
     y: 207.0
   }
 }
@@ -1492,7 +1492,7 @@ instances {
   id: "brick185"
   prototype: "/assets/brick.go"
   position {
-    x: 968.0
+    x: 266.0
     y: 207.0
   }
 }
@@ -1500,7 +1500,7 @@ instances {
   id: "brick186"
   prototype: "/assets/brick.go"
   position {
-    x: 489.0
+    x: 967.0
     y: 207.0
   }
 }
@@ -1508,7 +1508,7 @@ instances {
   id: "brick187"
   prototype: "/assets/brick.go"
   position {
-    x: 330.0
+    x: 138.0
     y: 207.0
   }
 }
@@ -1516,7 +1516,7 @@ instances {
   id: "brick188"
   prototype: "/assets/brick.go"
   position {
-    x: 138.0
+    x: 521.0
     y: 207.0
   }
 }
@@ -1524,7 +1524,7 @@ instances {
   id: "brick189"
   prototype: "/assets/brick.go"
   position {
-    x: 586.0
+    x: 489.0
     y: 207.0
   }
 }
@@ -1532,7 +1532,7 @@ instances {
   id: "brick190"
   prototype: "/assets/brick.go"
   position {
-    x: 393.0
+    x: 457.0
     y: 207.0
   }
 }
@@ -1540,7 +1540,7 @@ instances {
   id: "brick191"
   prototype: "/assets/brick.go"
   position {
-    x: 266.0
+    x: 648.0
     y: 207.0
   }
 }
@@ -1548,7 +1548,7 @@ instances {
   id: "brick192"
   prototype: "/assets/brick.go"
   position {
-    x: 904.0
+    x: 553.0
     y: 207.0
   }
 }
@@ -1556,7 +1556,7 @@ instances {
   id: "brick193"
   prototype: "/assets/brick.go"
   position {
-    x: 618.0
+    x: 75.0
     y: 207.0
   }
 }
@@ -1564,7 +1564,7 @@ instances {
   id: "brick194"
   prototype: "/assets/brick.go"
   position {
-    x: 425.0
+    x: 712.0
     y: 207.0
   }
 }
@@ -1572,7 +1572,7 @@ instances {
   id: "brick195"
   prototype: "/assets/brick.go"
   position {
-    x: 777.0
+    x: 935.0
     y: 207.0
   }
 }
@@ -1580,7 +1580,7 @@ instances {
   id: "brick196"
   prototype: "/assets/brick.go"
   position {
-    x: 170.0
+    x: 840.0
     y: 207.0
   }
 }
@@ -1588,7 +1588,7 @@ instances {
   id: "brick197"
   prototype: "/assets/brick.go"
   position {
-    x: 681.0
+    x: 393.0
     y: 207.0
   }
 }
@@ -1596,7 +1596,7 @@ instances {
   id: "brick198"
   prototype: "/assets/brick.go"
   position {
-    x: 713.0
+    x: 744.0
     y: 207.0
   }
 }
@@ -1604,7 +1604,7 @@ instances {
   id: "brick199"
   prototype: "/assets/brick.go"
   position {
-    x: 202.0
+    x: 617.0
     y: 207.0
   }
 }
@@ -1612,7 +1612,7 @@ instances {
   id: "brick200"
   prototype: "/assets/brick.go"
   position {
-    x: 362.0
+    x: 680.0
     y: 207.0
   }
 }
@@ -1620,7 +1620,7 @@ instances {
   id: "brick201"
   prototype: "/assets/brick.go"
   position {
-    x: 107.0
+    x: 903.0
     y: 207.0
   }
 }
@@ -1636,7 +1636,7 @@ instances {
   id: "brick203"
   prototype: "/assets/brick.go"
   position {
-    x: 554.0
+    x: 43.0
     y: 207.0
   }
 }
@@ -1644,7 +1644,7 @@ instances {
   id: "brick204"
   prototype: "/assets/brick.go"
   position {
-    x: 745.0
+    x: 776.0
     y: 207.0
   }
 }
@@ -1652,7 +1652,7 @@ instances {
   id: "brick205"
   prototype: "/assets/brick.go"
   position {
-    x: 522.0
+    x: 330.0
     y: 207.0
   }
 }
@@ -1660,7 +1660,7 @@ instances {
   id: "brick206"
   prototype: "/assets/brick.go"
   position {
-    x: 649.0
+    x: 362.0
     y: 207.0
   }
 }
@@ -1668,7 +1668,7 @@ instances {
   id: "brick207"
   prototype: "/assets/brick.go"
   position {
-    x: 936.0
+    x: 234.0
     y: 207.0
   }
 }
@@ -1676,7 +1676,7 @@ instances {
   id: "brick208"
   prototype: "/assets/brick.go"
   position {
-    x: 873.0
+    x: 298.0
     y: 207.0
   }
 }
@@ -1684,7 +1684,7 @@ instances {
   id: "brick209"
   prototype: "/assets/brick.go"
   position {
-    x: 809.0
+    x: 585.0
     y: 207.0
   }
 }
@@ -1692,7 +1692,7 @@ instances {
   id: "brick210"
   prototype: "/assets/brick.go"
   position {
-    x: 43.0
+    x: 170.0
     y: 207.0
   }
 }
@@ -1700,7 +1700,7 @@ instances {
   id: "brick211"
   prototype: "/assets/brick.go"
   position {
-    x: 75.0
+    x: 202.0
     y: 207.0
   }
 }
@@ -1708,7 +1708,7 @@ instances {
   id: "brick212"
   prototype: "/assets/brick.go"
   position {
-    x: 234.0
+    x: 872.0
     y: 207.0
   }
 }
@@ -1716,7 +1716,7 @@ instances {
   id: "brick213"
   prototype: "/assets/brick.go"
   position {
-    x: 298.0
+    x: 808.0
     y: 207.0
   }
 }
@@ -1724,7 +1724,7 @@ instances {
   id: "brick214"
   prototype: "/assets/brick.go"
   position {
-    x: 841.0
+    x: 107.0
     y: 207.0
   }
 }
@@ -1732,7 +1732,7 @@ instances {
   id: "brick215"
   prototype: "/assets/brick.go"
   position {
-    x: 457.0
+    x: 425.0
     y: 207.0
   }
 }
@@ -1740,7 +1740,7 @@ instances {
   id: "brick216"
   prototype: "/assets/brick.go"
   position {
-    x: 968.0
+    x: 266.0
     y: 207.0
   }
 }
@@ -1755,7 +1755,11 @@ embedded_instances {
 }
 embedded_instances {
   id: "boss"
-  data: "embedded_components {\n"
+  data: "components {\n"
+  "  id: \"boss\"\n"
+  "  component: \"/scripts/boss.script\"\n"
+  "}\n"
+  "embedded_components {\n"
   "  id: \"sprite\"\n"
   "  type: \"sprite\"\n"
   "  data: \"default_animation: \\\"boss\\\"\\n"
@@ -1766,10 +1770,37 @@ embedded_instances {
   "}\\n"
   "\"\n"
   "}\n"
+  "embedded_components {\n"
+  "  id: \"collisionobject\"\n"
+  "  type: \"collisionobject\"\n"
+  "  data: \"type: COLLISION_OBJECT_TYPE_KINEMATIC\\n"
+  "mass: 0.0\\n"
+  "friction: 0.1\\n"
+  "restitution: 0.5\\n"
+  "group: \\\"boss\\\"\\n"
+  "mask: \\\"player\\\"\\n"
+  "mask: \\\"brick\\\"\\n"
+  "embedded_collision_shape {\\n"
+  "  shapes {\\n"
+  "    shape_type: TYPE_BOX\\n"
+  "    position {\\n"
+  "      y: -105.0\\n"
+  "    }\\n"
+  "    rotation {\\n"
+  "    }\\n"
+  "    index: 0\\n"
+  "    count: 3\\n"
+  "  }\\n"
+  "  data: 117.34493\\n"
+  "  data: 40.701427\\n"
+  "  data: 10.0\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
   ""
   position {
     x: 277.0
-    y: 504.0
+    y: 480.0
   }
 }
 embedded_instances {
@@ -1853,7 +1884,7 @@ embedded_instances {
   children: "brick61"
   data: ""
   position {
-    y: -33.0
+    y: -31.0
   }
 }
 embedded_instances {
@@ -1891,7 +1922,7 @@ embedded_instances {
   children: "brick92"
   data: ""
   position {
-    y: -65.0
+    y: -62.0
   }
 }
 embedded_instances {
@@ -1929,7 +1960,7 @@ embedded_instances {
   children: "brick99"
   data: ""
   position {
-    y: -97.0
+    y: -93.0
   }
 }
 embedded_instances {
@@ -1967,7 +1998,7 @@ embedded_instances {
   children: "brick154"
   data: ""
   position {
-    y: -129.0
+    y: -124.0
   }
 }
 embedded_instances {
@@ -2005,7 +2036,7 @@ embedded_instances {
   children: "brick185"
   data: ""
   position {
-    y: -161.0
+    y: -155.0
   }
 }
 embedded_instances {
@@ -2043,6 +2074,6 @@ embedded_instances {
   children: "brick216"
   data: ""
   position {
-    y: -194.0
+    y: -188.0
   }
 }
