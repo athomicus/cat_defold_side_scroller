@@ -42,11 +42,18 @@ function update(self, dt)
 end
 
 function on_message(self, message_id, message, sender)
-	if message_id == hash("trigger_response") and message.enter and self.state == STATE.ATTACK then
+	if message_id ~= hash("trigger_response") or not message.enter then
+		return
+	end
+
+	if self.state == STATE.ATTACK then
+		if message.other_group == hash("player") then
+			set_state(self, STATE.BACK)
+			return
+		end
+		
 		if message.other_group == hash("brick")  then
 			go.delete(message.other_id) --skasuj obiekt other-id tu bedzie cegla
-			set_state(self, STATE.BACK)
-		elseif message.other_group == hash("player") then
 			set_state(self, STATE.BACK)
 		end
 	end
