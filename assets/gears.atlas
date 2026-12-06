@@ -4,4 +4,7 @@ images {
 images {
   image: "/assets/splat.png"
 }
+images {
+  image: "/assets/brick.png"
+}
 extrude_borders: 2

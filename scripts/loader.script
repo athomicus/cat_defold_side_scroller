@@ -5,8 +5,8 @@ local LEVELS = { "#level1", "#level2","#level3" }   -- id komponentów proxy, po
 
 --==================================  CRAZY GAMES BANNER Med ===================
 local function cg_ready()
-	if not crazygames then return false end
-	local env = crazygames.get_environment()
+	if not crazygames then return false end --crazygames ->globalna tablica od crazygames
+	local env = crazygames.get_environment() --zwraca local lub crazygame lub disabled
 	return env == "local" or env == "crazygames"
 end
 
@@ -16,7 +16,7 @@ local function with_midgame_ad(self, on_done)
 	if leaving_title or not cg_ready() then
 		on_done(self)
 		return
-	end --plansza 1 lub nie ma rekalmy wywolaj przekazywana funkcje on_done
+	end --plansza 1 lub nie ma reklamy wywolaj przekazywana funkcje on_done
 	crazygames.gameplay_stop()
 	sound.set_group_gain("master", 0)
 	crazygames.show_midgame_ad(function(self, result)

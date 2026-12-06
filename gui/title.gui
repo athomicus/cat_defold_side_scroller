@@ -61,7 +61,6 @@ nodes {
     z: 0.0
   }
   type: TYPE_TEXT
-  text: "0"
   font: "always_on_top"
   id: "score"
   inherit_alpha: true

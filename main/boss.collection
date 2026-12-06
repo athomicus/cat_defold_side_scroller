@@ -1,0 +1,2048 @@
+name: "boss"
+instances {
+  id: "player"
+  prototype: "/player/player.go"
+  position {
+    x: 50.0
+    y: 279.0
+    z: 0.1
+  }
+}
+instances {
+  id: "brick15"
+  prototype: "/assets/brick.go"
+  position {
+    x: 489.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick10"
+  prototype: "/assets/brick.go"
+  position {
+    x: 330.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick4"
+  prototype: "/assets/brick.go"
+  position {
+    x: 138.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick28"
+  prototype: "/assets/brick.go"
+  position {
+    x: 586.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick12"
+  prototype: "/assets/brick.go"
+  position {
+    x: 393.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick8"
+  prototype: "/assets/brick.go"
+  position {
+    x: 266.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick19"
+  prototype: "/assets/brick.go"
+  position {
+    x: 904.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick25"
+  prototype: "/assets/brick.go"
+  position {
+    x: 618.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick13"
+  prototype: "/assets/brick.go"
+  position {
+    x: 425.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick20"
+  prototype: "/assets/brick.go"
+  position {
+    x: 777.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick5"
+  prototype: "/assets/brick.go"
+  position {
+    x: 170.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick22"
+  prototype: "/assets/brick.go"
+  position {
+    x: 681.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick23"
+  prototype: "/assets/brick.go"
+  position {
+    x: 713.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick6"
+  prototype: "/assets/brick.go"
+  position {
+    x: 202.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick11"
+  prototype: "/assets/brick.go"
+  position {
+    x: 362.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick3"
+  prototype: "/assets/brick.go"
+  position {
+    x: 107.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick"
+  prototype: "/assets/brick.go"
+  position {
+    x: 11.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick27"
+  prototype: "/assets/brick.go"
+  position {
+    x: 554.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick29"
+  prototype: "/assets/brick.go"
+  position {
+    x: 745.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick26"
+  prototype: "/assets/brick.go"
+  position {
+    x: 522.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick18"
+  prototype: "/assets/brick.go"
+  position {
+    x: 649.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick21"
+  prototype: "/assets/brick.go"
+  position {
+    x: 936.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick24"
+  prototype: "/assets/brick.go"
+  position {
+    x: 873.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick30"
+  prototype: "/assets/brick.go"
+  position {
+    x: 809.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick1"
+  prototype: "/assets/brick.go"
+  position {
+    x: 43.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick2"
+  prototype: "/assets/brick.go"
+  position {
+    x: 75.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick7"
+  prototype: "/assets/brick.go"
+  position {
+    x: 234.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick9"
+  prototype: "/assets/brick.go"
+  position {
+    x: 298.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick17"
+  prototype: "/assets/brick.go"
+  position {
+    x: 841.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick14"
+  prototype: "/assets/brick.go"
+  position {
+    x: 457.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick31"
+  prototype: "/assets/brick.go"
+  position {
+    x: 968.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick16"
+  prototype: "/assets/brick.go"
+  position {
+    x: 489.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick32"
+  prototype: "/assets/brick.go"
+  position {
+    x: 330.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick33"
+  prototype: "/assets/brick.go"
+  position {
+    x: 138.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick34"
+  prototype: "/assets/brick.go"
+  position {
+    x: 586.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick35"
+  prototype: "/assets/brick.go"
+  position {
+    x: 393.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick36"
+  prototype: "/assets/brick.go"
+  position {
+    x: 266.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick37"
+  prototype: "/assets/brick.go"
+  position {
+    x: 904.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick38"
+  prototype: "/assets/brick.go"
+  position {
+    x: 618.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick39"
+  prototype: "/assets/brick.go"
+  position {
+    x: 425.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick40"
+  prototype: "/assets/brick.go"
+  position {
+    x: 777.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick41"
+  prototype: "/assets/brick.go"
+  position {
+    x: 170.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick42"
+  prototype: "/assets/brick.go"
+  position {
+    x: 681.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick43"
+  prototype: "/assets/brick.go"
+  position {
+    x: 713.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick44"
+  prototype: "/assets/brick.go"
+  position {
+    x: 202.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick45"
+  prototype: "/assets/brick.go"
+  position {
+    x: 362.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick46"
+  prototype: "/assets/brick.go"
+  position {
+    x: 107.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick47"
+  prototype: "/assets/brick.go"
+  position {
+    x: 11.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick48"
+  prototype: "/assets/brick.go"
+  position {
+    x: 554.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick49"
+  prototype: "/assets/brick.go"
+  position {
+    x: 745.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick50"
+  prototype: "/assets/brick.go"
+  position {
+    x: 522.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick51"
+  prototype: "/assets/brick.go"
+  position {
+    x: 649.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick52"
+  prototype: "/assets/brick.go"
+  position {
+    x: 936.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick53"
+  prototype: "/assets/brick.go"
+  position {
+    x: 873.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick54"
+  prototype: "/assets/brick.go"
+  position {
+    x: 809.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick55"
+  prototype: "/assets/brick.go"
+  position {
+    x: 43.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick56"
+  prototype: "/assets/brick.go"
+  position {
+    x: 75.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick57"
+  prototype: "/assets/brick.go"
+  position {
+    x: 234.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick58"
+  prototype: "/assets/brick.go"
+  position {
+    x: 298.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick59"
+  prototype: "/assets/brick.go"
+  position {
+    x: 841.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick60"
+  prototype: "/assets/brick.go"
+  position {
+    x: 457.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick61"
+  prototype: "/assets/brick.go"
+  position {
+    x: 968.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick62"
+  prototype: "/assets/brick.go"
+  position {
+    x: 489.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick63"
+  prototype: "/assets/brick.go"
+  position {
+    x: 330.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick64"
+  prototype: "/assets/brick.go"
+  position {
+    x: 138.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick65"
+  prototype: "/assets/brick.go"
+  position {
+    x: 586.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick66"
+  prototype: "/assets/brick.go"
+  position {
+    x: 393.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick67"
+  prototype: "/assets/brick.go"
+  position {
+    x: 266.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick68"
+  prototype: "/assets/brick.go"
+  position {
+    x: 904.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick69"
+  prototype: "/assets/brick.go"
+  position {
+    x: 618.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick70"
+  prototype: "/assets/brick.go"
+  position {
+    x: 425.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick71"
+  prototype: "/assets/brick.go"
+  position {
+    x: 777.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick72"
+  prototype: "/assets/brick.go"
+  position {
+    x: 170.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick73"
+  prototype: "/assets/brick.go"
+  position {
+    x: 681.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick74"
+  prototype: "/assets/brick.go"
+  position {
+    x: 713.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick75"
+  prototype: "/assets/brick.go"
+  position {
+    x: 202.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick76"
+  prototype: "/assets/brick.go"
+  position {
+    x: 362.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick77"
+  prototype: "/assets/brick.go"
+  position {
+    x: 107.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick78"
+  prototype: "/assets/brick.go"
+  position {
+    x: 11.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick79"
+  prototype: "/assets/brick.go"
+  position {
+    x: 554.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick80"
+  prototype: "/assets/brick.go"
+  position {
+    x: 745.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick81"
+  prototype: "/assets/brick.go"
+  position {
+    x: 522.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick82"
+  prototype: "/assets/brick.go"
+  position {
+    x: 649.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick83"
+  prototype: "/assets/brick.go"
+  position {
+    x: 936.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick84"
+  prototype: "/assets/brick.go"
+  position {
+    x: 873.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick85"
+  prototype: "/assets/brick.go"
+  position {
+    x: 809.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick86"
+  prototype: "/assets/brick.go"
+  position {
+    x: 43.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick87"
+  prototype: "/assets/brick.go"
+  position {
+    x: 75.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick88"
+  prototype: "/assets/brick.go"
+  position {
+    x: 234.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick89"
+  prototype: "/assets/brick.go"
+  position {
+    x: 298.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick90"
+  prototype: "/assets/brick.go"
+  position {
+    x: 841.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick91"
+  prototype: "/assets/brick.go"
+  position {
+    x: 457.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick92"
+  prototype: "/assets/brick.go"
+  position {
+    x: 968.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick93"
+  prototype: "/assets/brick.go"
+  position {
+    x: 489.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick94"
+  prototype: "/assets/brick.go"
+  position {
+    x: 330.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick95"
+  prototype: "/assets/brick.go"
+  position {
+    x: 138.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick96"
+  prototype: "/assets/brick.go"
+  position {
+    x: 586.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick97"
+  prototype: "/assets/brick.go"
+  position {
+    x: 393.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick98"
+  prototype: "/assets/brick.go"
+  position {
+    x: 266.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick99"
+  prototype: "/assets/brick.go"
+  position {
+    x: 904.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick100"
+  prototype: "/assets/brick.go"
+  position {
+    x: 618.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick101"
+  prototype: "/assets/brick.go"
+  position {
+    x: 425.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick102"
+  prototype: "/assets/brick.go"
+  position {
+    x: 777.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick103"
+  prototype: "/assets/brick.go"
+  position {
+    x: 170.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick104"
+  prototype: "/assets/brick.go"
+  position {
+    x: 681.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick105"
+  prototype: "/assets/brick.go"
+  position {
+    x: 713.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick106"
+  prototype: "/assets/brick.go"
+  position {
+    x: 202.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick107"
+  prototype: "/assets/brick.go"
+  position {
+    x: 362.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick108"
+  prototype: "/assets/brick.go"
+  position {
+    x: 107.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick109"
+  prototype: "/assets/brick.go"
+  position {
+    x: 11.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick110"
+  prototype: "/assets/brick.go"
+  position {
+    x: 554.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick111"
+  prototype: "/assets/brick.go"
+  position {
+    x: 745.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick112"
+  prototype: "/assets/brick.go"
+  position {
+    x: 522.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick113"
+  prototype: "/assets/brick.go"
+  position {
+    x: 649.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick114"
+  prototype: "/assets/brick.go"
+  position {
+    x: 936.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick115"
+  prototype: "/assets/brick.go"
+  position {
+    x: 873.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick116"
+  prototype: "/assets/brick.go"
+  position {
+    x: 809.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick117"
+  prototype: "/assets/brick.go"
+  position {
+    x: 43.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick118"
+  prototype: "/assets/brick.go"
+  position {
+    x: 75.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick119"
+  prototype: "/assets/brick.go"
+  position {
+    x: 234.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick120"
+  prototype: "/assets/brick.go"
+  position {
+    x: 298.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick121"
+  prototype: "/assets/brick.go"
+  position {
+    x: 841.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick122"
+  prototype: "/assets/brick.go"
+  position {
+    x: 457.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick123"
+  prototype: "/assets/brick.go"
+  position {
+    x: 968.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick124"
+  prototype: "/assets/brick.go"
+  position {
+    x: 489.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick125"
+  prototype: "/assets/brick.go"
+  position {
+    x: 330.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick126"
+  prototype: "/assets/brick.go"
+  position {
+    x: 138.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick127"
+  prototype: "/assets/brick.go"
+  position {
+    x: 586.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick128"
+  prototype: "/assets/brick.go"
+  position {
+    x: 393.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick129"
+  prototype: "/assets/brick.go"
+  position {
+    x: 266.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick130"
+  prototype: "/assets/brick.go"
+  position {
+    x: 904.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick131"
+  prototype: "/assets/brick.go"
+  position {
+    x: 618.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick132"
+  prototype: "/assets/brick.go"
+  position {
+    x: 425.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick133"
+  prototype: "/assets/brick.go"
+  position {
+    x: 777.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick134"
+  prototype: "/assets/brick.go"
+  position {
+    x: 170.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick135"
+  prototype: "/assets/brick.go"
+  position {
+    x: 681.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick136"
+  prototype: "/assets/brick.go"
+  position {
+    x: 713.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick137"
+  prototype: "/assets/brick.go"
+  position {
+    x: 202.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick138"
+  prototype: "/assets/brick.go"
+  position {
+    x: 362.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick139"
+  prototype: "/assets/brick.go"
+  position {
+    x: 107.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick140"
+  prototype: "/assets/brick.go"
+  position {
+    x: 11.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick141"
+  prototype: "/assets/brick.go"
+  position {
+    x: 554.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick142"
+  prototype: "/assets/brick.go"
+  position {
+    x: 745.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick143"
+  prototype: "/assets/brick.go"
+  position {
+    x: 522.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick144"
+  prototype: "/assets/brick.go"
+  position {
+    x: 649.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick145"
+  prototype: "/assets/brick.go"
+  position {
+    x: 936.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick146"
+  prototype: "/assets/brick.go"
+  position {
+    x: 873.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick147"
+  prototype: "/assets/brick.go"
+  position {
+    x: 809.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick148"
+  prototype: "/assets/brick.go"
+  position {
+    x: 43.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick149"
+  prototype: "/assets/brick.go"
+  position {
+    x: 75.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick150"
+  prototype: "/assets/brick.go"
+  position {
+    x: 234.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick151"
+  prototype: "/assets/brick.go"
+  position {
+    x: 298.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick152"
+  prototype: "/assets/brick.go"
+  position {
+    x: 841.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick153"
+  prototype: "/assets/brick.go"
+  position {
+    x: 457.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick154"
+  prototype: "/assets/brick.go"
+  position {
+    x: 968.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick155"
+  prototype: "/assets/brick.go"
+  position {
+    x: 489.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick156"
+  prototype: "/assets/brick.go"
+  position {
+    x: 330.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick157"
+  prototype: "/assets/brick.go"
+  position {
+    x: 138.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick158"
+  prototype: "/assets/brick.go"
+  position {
+    x: 586.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick159"
+  prototype: "/assets/brick.go"
+  position {
+    x: 393.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick160"
+  prototype: "/assets/brick.go"
+  position {
+    x: 266.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick161"
+  prototype: "/assets/brick.go"
+  position {
+    x: 904.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick162"
+  prototype: "/assets/brick.go"
+  position {
+    x: 618.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick163"
+  prototype: "/assets/brick.go"
+  position {
+    x: 425.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick164"
+  prototype: "/assets/brick.go"
+  position {
+    x: 777.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick165"
+  prototype: "/assets/brick.go"
+  position {
+    x: 170.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick166"
+  prototype: "/assets/brick.go"
+  position {
+    x: 681.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick167"
+  prototype: "/assets/brick.go"
+  position {
+    x: 713.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick168"
+  prototype: "/assets/brick.go"
+  position {
+    x: 202.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick169"
+  prototype: "/assets/brick.go"
+  position {
+    x: 362.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick170"
+  prototype: "/assets/brick.go"
+  position {
+    x: 107.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick171"
+  prototype: "/assets/brick.go"
+  position {
+    x: 11.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick172"
+  prototype: "/assets/brick.go"
+  position {
+    x: 554.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick173"
+  prototype: "/assets/brick.go"
+  position {
+    x: 745.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick174"
+  prototype: "/assets/brick.go"
+  position {
+    x: 522.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick175"
+  prototype: "/assets/brick.go"
+  position {
+    x: 649.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick176"
+  prototype: "/assets/brick.go"
+  position {
+    x: 936.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick177"
+  prototype: "/assets/brick.go"
+  position {
+    x: 873.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick178"
+  prototype: "/assets/brick.go"
+  position {
+    x: 809.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick179"
+  prototype: "/assets/brick.go"
+  position {
+    x: 43.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick180"
+  prototype: "/assets/brick.go"
+  position {
+    x: 75.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick181"
+  prototype: "/assets/brick.go"
+  position {
+    x: 234.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick182"
+  prototype: "/assets/brick.go"
+  position {
+    x: 298.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick183"
+  prototype: "/assets/brick.go"
+  position {
+    x: 841.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick184"
+  prototype: "/assets/brick.go"
+  position {
+    x: 457.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick185"
+  prototype: "/assets/brick.go"
+  position {
+    x: 968.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick186"
+  prototype: "/assets/brick.go"
+  position {
+    x: 489.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick187"
+  prototype: "/assets/brick.go"
+  position {
+    x: 330.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick188"
+  prototype: "/assets/brick.go"
+  position {
+    x: 138.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick189"
+  prototype: "/assets/brick.go"
+  position {
+    x: 586.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick190"
+  prototype: "/assets/brick.go"
+  position {
+    x: 393.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick191"
+  prototype: "/assets/brick.go"
+  position {
+    x: 266.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick192"
+  prototype: "/assets/brick.go"
+  position {
+    x: 904.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick193"
+  prototype: "/assets/brick.go"
+  position {
+    x: 618.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick194"
+  prototype: "/assets/brick.go"
+  position {
+    x: 425.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick195"
+  prototype: "/assets/brick.go"
+  position {
+    x: 777.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick196"
+  prototype: "/assets/brick.go"
+  position {
+    x: 170.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick197"
+  prototype: "/assets/brick.go"
+  position {
+    x: 681.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick198"
+  prototype: "/assets/brick.go"
+  position {
+    x: 713.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick199"
+  prototype: "/assets/brick.go"
+  position {
+    x: 202.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick200"
+  prototype: "/assets/brick.go"
+  position {
+    x: 362.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick201"
+  prototype: "/assets/brick.go"
+  position {
+    x: 107.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick202"
+  prototype: "/assets/brick.go"
+  position {
+    x: 11.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick203"
+  prototype: "/assets/brick.go"
+  position {
+    x: 554.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick204"
+  prototype: "/assets/brick.go"
+  position {
+    x: 745.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick205"
+  prototype: "/assets/brick.go"
+  position {
+    x: 522.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick206"
+  prototype: "/assets/brick.go"
+  position {
+    x: 649.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick207"
+  prototype: "/assets/brick.go"
+  position {
+    x: 936.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick208"
+  prototype: "/assets/brick.go"
+  position {
+    x: 873.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick209"
+  prototype: "/assets/brick.go"
+  position {
+    x: 809.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick210"
+  prototype: "/assets/brick.go"
+  position {
+    x: 43.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick211"
+  prototype: "/assets/brick.go"
+  position {
+    x: 75.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick212"
+  prototype: "/assets/brick.go"
+  position {
+    x: 234.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick213"
+  prototype: "/assets/brick.go"
+  position {
+    x: 298.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick214"
+  prototype: "/assets/brick.go"
+  position {
+    x: 841.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick215"
+  prototype: "/assets/brick.go"
+  position {
+    x: 457.0
+    y: 207.0
+  }
+}
+instances {
+  id: "brick216"
+  prototype: "/assets/brick.go"
+  position {
+    x: 968.0
+    y: 207.0
+  }
+}
+scale_along_z: 0
+embedded_instances {
+  id: "hud"
+  data: "components {\n"
+  "  id: \"hud\"\n"
+  "  component: \"/gui/hud.gui\"\n"
+  "}\n"
+  ""
+}
+embedded_instances {
+  id: "boss"
+  data: "embedded_components {\n"
+  "  id: \"sprite\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"boss\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/tree.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 277.0
+    y: 504.0
+  }
+}
+embedded_instances {
+  id: "bricks"
+  children: "line"
+  children: "line1"
+  children: "line2"
+  children: "line3"
+  children: "line4"
+  children: "line5"
+  children: "line6"
+  data: ""
+}
+embedded_instances {
+  id: "line"
+  children: "brick"
+  children: "brick1"
+  children: "brick10"
+  children: "brick11"
+  children: "brick12"
+  children: "brick13"
+  children: "brick14"
+  children: "brick15"
+  children: "brick17"
+  children: "brick18"
+  children: "brick19"
+  children: "brick2"
+  children: "brick20"
+  children: "brick21"
+  children: "brick22"
+  children: "brick23"
+  children: "brick24"
+  children: "brick25"
+  children: "brick26"
+  children: "brick27"
+  children: "brick28"
+  children: "brick29"
+  children: "brick3"
+  children: "brick30"
+  children: "brick31"
+  children: "brick4"
+  children: "brick5"
+  children: "brick6"
+  children: "brick7"
+  children: "brick8"
+  children: "brick9"
+  data: ""
+}
+embedded_instances {
+  id: "line1"
+  children: "brick16"
+  children: "brick32"
+  children: "brick33"
+  children: "brick34"
+  children: "brick35"
+  children: "brick36"
+  children: "brick37"
+  children: "brick38"
+  children: "brick39"
+  children: "brick40"
+  children: "brick41"
+  children: "brick42"
+  children: "brick43"
+  children: "brick44"
+  children: "brick45"
+  children: "brick46"
+  children: "brick47"
+  children: "brick48"
+  children: "brick49"
+  children: "brick50"
+  children: "brick51"
+  children: "brick52"
+  children: "brick53"
+  children: "brick54"
+  children: "brick55"
+  children: "brick56"
+  children: "brick57"
+  children: "brick58"
+  children: "brick59"
+  children: "brick60"
+  children: "brick61"
+  data: ""
+  position {
+    y: -33.0
+  }
+}
+embedded_instances {
+  id: "line2"
+  children: "brick62"
+  children: "brick63"
+  children: "brick64"
+  children: "brick65"
+  children: "brick66"
+  children: "brick67"
+  children: "brick68"
+  children: "brick69"
+  children: "brick70"
+  children: "brick71"
+  children: "brick72"
+  children: "brick73"
+  children: "brick74"
+  children: "brick75"
+  children: "brick76"
+  children: "brick77"
+  children: "brick78"
+  children: "brick79"
+  children: "brick80"
+  children: "brick81"
+  children: "brick82"
+  children: "brick83"
+  children: "brick84"
+  children: "brick85"
+  children: "brick86"
+  children: "brick87"
+  children: "brick88"
+  children: "brick89"
+  children: "brick90"
+  children: "brick91"
+  children: "brick92"
+  data: ""
+  position {
+    y: -65.0
+  }
+}
+embedded_instances {
+  id: "line3"
+  children: "brick100"
+  children: "brick101"
+  children: "brick102"
+  children: "brick103"
+  children: "brick104"
+  children: "brick105"
+  children: "brick106"
+  children: "brick107"
+  children: "brick108"
+  children: "brick109"
+  children: "brick110"
+  children: "brick111"
+  children: "brick112"
+  children: "brick113"
+  children: "brick114"
+  children: "brick115"
+  children: "brick116"
+  children: "brick117"
+  children: "brick118"
+  children: "brick119"
+  children: "brick120"
+  children: "brick121"
+  children: "brick122"
+  children: "brick123"
+  children: "brick93"
+  children: "brick94"
+  children: "brick95"
+  children: "brick96"
+  children: "brick97"
+  children: "brick98"
+  children: "brick99"
+  data: ""
+  position {
+    y: -97.0
+  }
+}
+embedded_instances {
+  id: "line4"
+  children: "brick124"
+  children: "brick125"
+  children: "brick126"
+  children: "brick127"
+  children: "brick128"
+  children: "brick129"
+  children: "brick130"
+  children: "brick131"
+  children: "brick132"
+  children: "brick133"
+  children: "brick134"
+  children: "brick135"
+  children: "brick136"
+  children: "brick137"
+  children: "brick138"
+  children: "brick139"
+  children: "brick140"
+  children: "brick141"
+  children: "brick142"
+  children: "brick143"
+  children: "brick144"
+  children: "brick145"
+  children: "brick146"
+  children: "brick147"
+  children: "brick148"
+  children: "brick149"
+  children: "brick150"
+  children: "brick151"
+  children: "brick152"
+  children: "brick153"
+  children: "brick154"
+  data: ""
+  position {
+    y: -129.0
+  }
+}
+embedded_instances {
+  id: "line5"
+  children: "brick155"
+  children: "brick156"
+  children: "brick157"
+  children: "brick158"
+  children: "brick159"
+  children: "brick160"
+  children: "brick161"
+  children: "brick162"
+  children: "brick163"
+  children: "brick164"
+  children: "brick165"
+  children: "brick166"
+  children: "brick167"
+  children: "brick168"
+  children: "brick169"
+  children: "brick170"
+  children: "brick171"
+  children: "brick172"
+  children: "brick173"
+  children: "brick174"
+  children: "brick175"
+  children: "brick176"
+  children: "brick177"
+  children: "brick178"
+  children: "brick179"
+  children: "brick180"
+  children: "brick181"
+  children: "brick182"
+  children: "brick183"
+  children: "brick184"
+  children: "brick185"
+  data: ""
+  position {
+    y: -161.0
+  }
+}
+embedded_instances {
+  id: "line6"
+  children: "brick186"
+  children: "brick187"
+  children: "brick188"
+  children: "brick189"
+  children: "brick190"
+  children: "brick191"
+  children: "brick192"
+  children: "brick193"
+  children: "brick194"
+  children: "brick195"
+  children: "brick196"
+  children: "brick197"
+  children: "brick198"
+  children: "brick199"
+  children: "brick200"
+  children: "brick201"
+  children: "brick202"
+  children: "brick203"
+  children: "brick204"
+  children: "brick205"
+  children: "brick206"
+  children: "brick207"
+  children: "brick208"
+  children: "brick209"
+  children: "brick210"
+  children: "brick211"
+  children: "brick212"
+  children: "brick213"
+  children: "brick214"
+  children: "brick215"
+  children: "brick216"
+  data: ""
+  position {
+    y: -194.0
+  }
+}
