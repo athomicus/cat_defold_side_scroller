@@ -67,6 +67,7 @@ function on_message(self, message_id, message, sender)
 		if self.state == STATE.ATTACK then
 			self.smash = true
 			sound.play("#smash")
+			msg.post("/camera#shake", "shake")
 			set_state(self, STATE.BACK)
 		end
 		if self.smash then
