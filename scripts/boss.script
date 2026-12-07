@@ -86,6 +86,12 @@ function boss_attack(self)
 
 end
 
+function go_to_first_level(self)
+	msg.post("/hud#hud", "show_win")
+	timer.delay(4, false, function()
+		msg.post("loader:/loader#loader", "next_level")
+	end)
+end
 function finish(self)
 	local move_to_y = -77
 	sound.play("#boss_defeated")
@@ -93,12 +99,7 @@ function finish(self)
 	go.animate(".", "position.y", go.PLAYBACK_ONCE_FORWARD, move_to_y, go.EASING_INCUBIC, 3, 0,function() go_to_first_level(self) end)
 end
 
-local function go_to_first_level(self)
-	msg.post("/hud#hud", "show_win")
-	timer.delay(4, false, function()
-		msg.post("loader:/loader#loader", "next_level")
-	end)
-end
+
 
 function boss_back(self)
 	local move_to_y = 480
