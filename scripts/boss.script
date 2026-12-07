@@ -9,7 +9,8 @@ local STATE = {
 }
 
 function init(self)
-		set_state(self,STATE.MOVE) 
+	set_state(self,STATE.MOVE) 
+	
 end
 
 
@@ -86,6 +87,7 @@ end
 
 function finish(self)
 	local move_to_y = -77
+	sound.play("#boss_defeated")
 	go.animate(".", "position.y", go.PLAYBACK_ONCE_FORWARD, move_to_y, go.EASING_INCUBIC, 3, 0,nil)
 end
 

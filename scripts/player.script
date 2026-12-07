@@ -1,4 +1,5 @@
 -- ctr +  alt  + i 
+go.property("not_go_above_screen", false) --gracz przechodzi za ekran
 local game_state = require("main.game_state")
 local LEFT = hash("left")
 local RIGHT = hash("right")
@@ -19,6 +20,7 @@ local play_animation --Func
 
 
 function init(self)
+	SCREEN_W = sys.get_config_int("display.width")
 	self.start_position_dark_level = go.get_position()
 	self.zebatka = false
 	self.forced_run = 0
@@ -64,6 +66,17 @@ function update(self, dt)
 
 	local position = go.get_position()
 	position = position + self.velocity * dt
+
+	--wrap cat jesli zmienna w edyt true (dla bossa)
+	local HALF_WIDTH = 8 --16 px ma kot
+	if self.wrap_screen then
+		if position.x < 0 +  HALF_WIDTH then
+			position.x = 0 + HALF_WIDTH 
+		elseif position.x > SCREEN_W - HALF_WIDTH then
+			position.x = SCREEN_W - HALF_WIDTH
+		end
+	end
+	----------------------------------
 	go.set_position(position)
 
 	if direction < 0 then

@@ -7,6 +7,14 @@ instances {
     y: 279.0
     z: 0.1
   }
+  component_properties {
+    id: "player"
+    properties {
+      id: "not_go_above_screen"
+      value: "true"
+      type: PROPERTY_TYPE_BOOLEAN
+    }
+  }
 }
 instances {
   id: "brick15"
@@ -1785,7 +1793,7 @@ embedded_instances {
   "  shapes {\\n"
   "    shape_type: TYPE_BOX\\n"
   "    position {\\n"
-  "      y: -106.0\\n"
+  "      y: -104.0\\n"
   "    }\\n"
   "    rotation {\\n"
   "    }\\n"
@@ -1793,7 +1801,7 @@ embedded_instances {
   "    count: 3\\n"
   "  }\\n"
   "  data: 113.431854\\n"
-  "  data: 35.531887\\n"
+  "  data: 31.506138\\n"
   "  data: 10.0\\n"
   "}\\n"
   "\"\n"
@@ -1803,6 +1811,12 @@ embedded_instances {
   "  type: \"sound\"\n"
   "  data: \"sound: \\\"/main/sfx/smashed_brick.wav\\\"\\n"
   "gain: 0.8\\n"
+  "\"\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"boss_defeated\"\n"
+  "  type: \"sound\"\n"
+  "  data: \"sound: \\\"/main/sfx/boss_defeated.wav\\\"\\n"
   "\"\n"
   "}\n"
   ""
