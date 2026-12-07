@@ -60881,6 +60881,16 @@ layers {
     tile: 201
   }
   cell {
+    x: 412
+    y: 5
+    tile: 201
+  }
+  cell {
+    x: 413
+    y: 5
+    tile: 201
+  }
+  cell {
     x: 414
     y: 5
     tile: 217
@@ -61252,6 +61262,11 @@ layers {
   }
   cell {
     x: 410
+    y: 6
+    tile: 201
+  }
+  cell {
+    x: 413
     y: 6
     tile: 201
   }

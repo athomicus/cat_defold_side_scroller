@@ -1823,7 +1823,7 @@ embedded_instances {
   "  id: \"victory\"\n"
   "  type: \"sound\"\n"
   "  data: \"sound: \\\"/main/sfx/victory.wav\\\"\\n"
-  "gain: 0.9\\n"
+  "gain: 0.6\\n"
   "\"\n"
   "}\n"
   ""

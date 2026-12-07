@@ -1,5 +1,5 @@
-
-local ATTACK_SPEED = 800
+local ATTACK_SPEED_MIN = 600
+local ATTACK_SPEED_MAX = 1100
 local STATE = {
 	MOVE = "move_over_player",
 	WAIT = "wait_moment",
@@ -15,6 +15,9 @@ end
 
 
 function move_over(self,move_to_x)
+	local t = 0.5 + math.random() * 0.5   -- od 0.5 do 1.0 s
+	go.animate(".", "position.x", go.PLAYBACK_ONCE_FORWARD, move_to_x, go.EASING_OUTCUBIC, t, 0,
+	function() set_state(self, STATE.WAIT) end)
 	go.animate(".", "position.x", go.PLAYBACK_ONCE_FORWARD, move_to_x, go.EASING_OUTCUBIC, 0.8, 0,
 	function() set_state(self,STATE.WAIT) end)
 end
@@ -30,6 +33,7 @@ function set_state(self,state)
 	elseif (self.state == STATE.DONE) then
 		finish(self)
 	elseif (self.state == STATE.ATTACK) then
+		self.attack_speed = math.random(ATTACK_SPEED_MIN, ATTACK_SPEED_MAX)
 		boss_attack(self)
 
 	elseif (self.state == STATE.BACK) then
@@ -43,7 +47,8 @@ function update(self, dt)
 	self.smash = false
 	if self.state == STATE.ATTACK then
 		local pos = go.get_position()
-		pos.y = pos.y - ATTACK_SPEED * dt
+		pos.y = pos.y - self.attack_speed * dt
+		
 		go.set_position(pos)
 	end
 end
@@ -89,7 +94,7 @@ end
 function go_to_first_level(self)
 	msg.post("/hud#hud", "show_win")
 	sound.play("#victory")
-	timer.delay(5, false, function()
+	timer.delay(6, false, function()
 		msg.post("loader:/loader#loader", "next_level")
 	end)
 end
