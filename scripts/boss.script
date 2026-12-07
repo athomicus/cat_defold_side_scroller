@@ -88,7 +88,8 @@ end
 
 function go_to_first_level(self)
 	msg.post("/hud#hud", "show_win")
-	timer.delay(4, false, function()
+	sound.play("#victory")
+	timer.delay(5, false, function()
 		msg.post("loader:/loader#loader", "next_level")
 	end)
 end

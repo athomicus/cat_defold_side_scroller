@@ -1819,6 +1819,13 @@ embedded_instances {
   "  data: \"sound: \\\"/main/sfx/boss_defeated.wav\\\"\\n"
   "\"\n"
   "}\n"
+  "embedded_components {\n"
+  "  id: \"victory\"\n"
+  "  type: \"sound\"\n"
+  "  data: \"sound: \\\"/main/sfx/victory.wav\\\"\\n"
+  "gain: 0.9\\n"
+  "\"\n"
+  "}\n"
   ""
   position {
     x: 277.0
