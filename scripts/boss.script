@@ -65,9 +65,11 @@ function on_message(self, message_id, message, sender)
 	if message.other_group == hash("brick") then
 		if self.state == STATE.ATTACK then
 			self.smash = true
+			sound.play("#smash")
 			set_state(self, STATE.BACK)
 		end
 		if self.smash then
+			
 			go.delete(message.other_id)
 		end
 	end

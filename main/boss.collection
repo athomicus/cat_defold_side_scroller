@@ -1798,6 +1798,13 @@ embedded_instances {
   "}\\n"
   "\"\n"
   "}\n"
+  "embedded_components {\n"
+  "  id: \"smash\"\n"
+  "  type: \"sound\"\n"
+  "  data: \"sound: \\\"/main/sfx/smashed_brick.wav\\\"\\n"
+  "gain: 0.8\\n"
+  "\"\n"
+  "}\n"
   ""
   position {
     x: 277.0
