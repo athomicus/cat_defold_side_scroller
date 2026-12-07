@@ -1,16 +1,18 @@
-local DURATION = 0.25   -- czas trzęsienia w sekundach
-local AMPLITUDE = 6     -- siła w pikselach
+local DURATION = 0.25
+local AMPLITUDE = 6
 
 function init(self)
 	self.base = go.get_position()
 	self.t = 0
+	self.duration = DURATION
+	self.amplitude = AMPLITUDE
 	msg.post("#camera", "acquire_camera_focus")
 end
 
 function update(self, dt)
 	if self.t > 0 then
 		self.t = self.t - dt
-		local a = AMPLITUDE * math.max(self.t, 0) / DURATION
+		local a = self.amplitude * math.max(self.t, 0) / self.duration
 		local ox = (math.random() * 2 - 1) * a
 		local oy = (math.random() * 2 - 1) * a
 		go.set_position(self.base + vmath.vector3(ox, oy, 0))
@@ -21,6 +23,8 @@ end
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("shake") then
-		self.t = DURATION
+		self.duration = message.duration or DURATION
+		self.amplitude = message.amplitude or AMPLITUDE
+		self.t = self.duration
 	end
 end

@@ -21,11 +21,17 @@ end
 function init(self)
 	self.deaths_node = gui.get_node("deaths")
 	self.icon_node = gui.get_node("box")
+	self.win_node = gui.get_node("you_win")
+	gui.set_enabled(self.win_node, false)
 end
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("set_deaths") then
 		gui.set_text(self.deaths_node, tostring(message.deaths_count))
 		blink(self, BLINKS)
+	elseif message_id == hash("show_win") then
+		gui.set_enabled(self.win_node, true)
+		gui.animate(self.win_node, "scale", vmath.vector3(1, 1, 1), gui.EASING_OUTBACK, 0.5)
+		
 	end
 end

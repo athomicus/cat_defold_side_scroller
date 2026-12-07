@@ -1,6 +1,6 @@
 --https://defold.com/assets/crazygames/
 local game_state = require("main.game_state")
-local LEVELS = { "#level1", "#level2","#level3" }   -- id komponentów proxy, po kolei
+local LEVELS = { "#level1", "#level2","#level3","level4" }   -- id komponentów proxy, po kolei
 
 
 --==================================  CRAZY GAMES BANNER Med ===================
