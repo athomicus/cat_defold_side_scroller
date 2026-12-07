@@ -1497,251 +1497,251 @@ instances {
   }
 }
 instances {
-  id: "brick186"
-  prototype: "/assets/brick.go"
-  position {
-    x: 967.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick187"
-  prototype: "/assets/brick.go"
-  position {
-    x: 138.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick188"
-  prototype: "/assets/brick.go"
-  position {
-    x: 521.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick189"
-  prototype: "/assets/brick.go"
-  position {
-    x: 489.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick190"
-  prototype: "/assets/brick.go"
-  position {
-    x: 457.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick191"
-  prototype: "/assets/brick.go"
-  position {
-    x: 648.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick192"
-  prototype: "/assets/brick.go"
-  position {
-    x: 553.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick193"
-  prototype: "/assets/brick.go"
-  position {
-    x: 75.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick194"
-  prototype: "/assets/brick.go"
-  position {
-    x: 712.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick195"
-  prototype: "/assets/brick.go"
-  position {
-    x: 935.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick196"
-  prototype: "/assets/brick.go"
-  position {
-    x: 840.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick197"
-  prototype: "/assets/brick.go"
-  position {
-    x: 393.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick198"
-  prototype: "/assets/brick.go"
-  position {
-    x: 744.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick199"
-  prototype: "/assets/brick.go"
-  position {
-    x: 617.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick200"
-  prototype: "/assets/brick.go"
-  position {
-    x: 680.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick201"
-  prototype: "/assets/brick.go"
-  position {
-    x: 903.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick202"
-  prototype: "/assets/brick.go"
+  id: "brick_last"
+  prototype: "/assets/brick_last.go"
   position {
     x: 11.0
-    y: 207.0
+    y: 209.0
   }
 }
 instances {
-  id: "brick203"
-  prototype: "/assets/brick.go"
+  id: "brick_last1"
+  prototype: "/assets/brick_last.go"
   position {
     x: 43.0
-    y: 207.0
+    y: 209.0
   }
 }
 instances {
-  id: "brick204"
-  prototype: "/assets/brick.go"
+  id: "brick_last2"
+  prototype: "/assets/brick_last.go"
   position {
-    x: 776.0
-    y: 207.0
+    x: 75.0
+    y: 209.0
   }
 }
 instances {
-  id: "brick205"
-  prototype: "/assets/brick.go"
-  position {
-    x: 330.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick206"
-  prototype: "/assets/brick.go"
-  position {
-    x: 362.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick207"
-  prototype: "/assets/brick.go"
-  position {
-    x: 234.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick208"
-  prototype: "/assets/brick.go"
-  position {
-    x: 298.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick209"
-  prototype: "/assets/brick.go"
-  position {
-    x: 585.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick210"
-  prototype: "/assets/brick.go"
-  position {
-    x: 170.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick211"
-  prototype: "/assets/brick.go"
-  position {
-    x: 202.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick212"
-  prototype: "/assets/brick.go"
-  position {
-    x: 872.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick213"
-  prototype: "/assets/brick.go"
-  position {
-    x: 808.0
-    y: 207.0
-  }
-}
-instances {
-  id: "brick214"
-  prototype: "/assets/brick.go"
+  id: "brick_last3"
+  prototype: "/assets/brick_last.go"
   position {
     x: 107.0
-    y: 207.0
+    y: 209.0
   }
 }
 instances {
-  id: "brick215"
-  prototype: "/assets/brick.go"
+  id: "brick_last4"
+  prototype: "/assets/brick_last.go"
   position {
-    x: 425.0
-    y: 207.0
+    x: 138.0
+    y: 209.0
   }
 }
 instances {
-  id: "brick216"
-  prototype: "/assets/brick.go"
+  id: "brick_last5"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 170.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last6"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 202.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last7"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 234.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last8"
+  prototype: "/assets/brick_last.go"
   position {
     x: 266.0
-    y: 207.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last9"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 298.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last10"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 330.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last11"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 362.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last12"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 393.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last13"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 425.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last14"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 457.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last15"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 489.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last16"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 967.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last17"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 553.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last19"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 744.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last20"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 840.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last21"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 712.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last22"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 680.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last23"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 648.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last24"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 903.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last25"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 872.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last26"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 521.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last27"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 776.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last28"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 935.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last29"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 617.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last30"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 585.0
+    y: 209.0
+  }
+}
+instances {
+  id: "brick_last31"
+  prototype: "/assets/brick_last.go"
+  position {
+    x: 808.0
+    y: 209.0
   }
 }
 scale_along_z: 0
@@ -1784,15 +1784,15 @@ embedded_instances {
   "  shapes {\\n"
   "    shape_type: TYPE_BOX\\n"
   "    position {\\n"
-  "      y: -105.0\\n"
+  "      y: -106.0\\n"
   "    }\\n"
   "    rotation {\\n"
   "    }\\n"
   "    index: 0\\n"
   "    count: 3\\n"
   "  }\\n"
-  "  data: 117.34493\\n"
-  "  data: 40.701427\\n"
+  "  data: 113.431854\\n"
+  "  data: 35.531887\\n"
   "  data: 10.0\\n"
   "}\\n"
   "\"\n"
@@ -2041,37 +2041,37 @@ embedded_instances {
 }
 embedded_instances {
   id: "line6"
-  children: "brick186"
-  children: "brick187"
-  children: "brick188"
-  children: "brick189"
-  children: "brick190"
-  children: "brick191"
-  children: "brick192"
-  children: "brick193"
-  children: "brick194"
-  children: "brick195"
-  children: "brick196"
-  children: "brick197"
-  children: "brick198"
-  children: "brick199"
-  children: "brick200"
-  children: "brick201"
-  children: "brick202"
-  children: "brick203"
-  children: "brick204"
-  children: "brick205"
-  children: "brick206"
-  children: "brick207"
-  children: "brick208"
-  children: "brick209"
-  children: "brick210"
-  children: "brick211"
-  children: "brick212"
-  children: "brick213"
-  children: "brick214"
-  children: "brick215"
-  children: "brick216"
+  children: "brick_last"
+  children: "brick_last1"
+  children: "brick_last10"
+  children: "brick_last11"
+  children: "brick_last12"
+  children: "brick_last13"
+  children: "brick_last14"
+  children: "brick_last15"
+  children: "brick_last16"
+  children: "brick_last17"
+  children: "brick_last19"
+  children: "brick_last2"
+  children: "brick_last20"
+  children: "brick_last21"
+  children: "brick_last22"
+  children: "brick_last23"
+  children: "brick_last24"
+  children: "brick_last25"
+  children: "brick_last26"
+  children: "brick_last27"
+  children: "brick_last28"
+  children: "brick_last29"
+  children: "brick_last3"
+  children: "brick_last30"
+  children: "brick_last31"
+  children: "brick_last4"
+  children: "brick_last5"
+  children: "brick_last6"
+  children: "brick_last7"
+  children: "brick_last8"
+  children: "brick_last9"
   data: ""
   position {
     y: -188.0
