@@ -1780,6 +1780,7 @@ embedded_instances {
   "group: \\\"boss\\\"\\n"
   "mask: \\\"player\\\"\\n"
   "mask: \\\"brick\\\"\\n"
+  "mask: \\\"brick_last\\\"\\n"
   "embedded_collision_shape {\\n"
   "  shapes {\\n"
   "    shape_type: TYPE_BOX\\n"
@@ -1801,6 +1802,7 @@ embedded_instances {
   position {
     x: 277.0
     y: 480.0
+    z: 0.3
   }
 }
 embedded_instances {

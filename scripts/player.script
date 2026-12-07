@@ -133,8 +133,12 @@ function on_message(self, message_id, message, sender)
 		--powinno dzialac tylko dla bariery przesuniecie kota w prawo
 		if sender.path == hash("/barrier") then
 			self.forced_run = FORCED_RUN_TIME
+		elseif sender.path == hash("/boss") then
+			--nic nie robie ale to nie zebatka i kot 
+			-- respawn w tym samym miejscu
 		else
-			-- trafienie od czegoś innego niż bariera (np. zębatki) = śmierć
+
+	-- trafienie od czegoś innego niż bariera (np. zębatki) = śmierć
 			msg.post("/splatter#splatter", "burst", { pos = go.get_position() })
 			self.zebatka = true
 		end
