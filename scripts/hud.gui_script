@@ -31,7 +31,8 @@ function on_message(self, message_id, message, sender)
 		blink(self, BLINKS)
 	elseif message_id == hash("show_win") then
 		gui.set_enabled(self.win_node, true)
-		gui.animate(self.win_node, "scale", vmath.vector3(1, 1, 1), gui.EASING_OUTBACK, 0.5)
+		gui.animate(self.win_node, "euler.z", 6, gui.EASING_INOUTSINE, 0.6, 0, nil, gui.PLAYBACK_LOOP_PINGPONG)
+		
 		
 	end
 end

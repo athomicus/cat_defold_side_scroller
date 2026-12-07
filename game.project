@@ -1,5 +1,5 @@
 [bootstrap]
-main_collection = /main/boss.collectionc
+main_collection = /main/loader.collectionc
 
 [script]
 shared_state = 1
