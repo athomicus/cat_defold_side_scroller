@@ -16,12 +16,10 @@ function init(self)
 end
 
 
-function move_over(self,move_to_x)
-	local t = 0.5 + math.random() * 0.5   -- od 0.5 do 1.0 s
+function move_over(self, move_to_x)
+	local t = 0.5 + math.random() * 0.5
 	go.animate(".", "position.x", go.PLAYBACK_ONCE_FORWARD, move_to_x, go.EASING_OUTCUBIC, t, 0,
 	function() set_state(self, STATE.WAIT) end)
-	go.animate(".", "position.x", go.PLAYBACK_ONCE_FORWARD, move_to_x, go.EASING_OUTCUBIC, 0.8, 0,
-	function() set_state(self,STATE.WAIT) end)
 end
 
 function set_state(self,state)

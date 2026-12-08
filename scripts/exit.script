@@ -1,6 +1,10 @@
+go.property("has_barrier", false)
 function on_message(self, message_id, message, sender)
 	if message_id == hash("trigger_response") and message.enter and message.other_group == hash("player") then
-		msg.post("/barrier", "stop")
+		if self.has_barrier then
+			msg.post("/barrier", "stop")
+		end
+		
 		msg.post("loader:/loader#loader", "next_level")
 	end
 end
