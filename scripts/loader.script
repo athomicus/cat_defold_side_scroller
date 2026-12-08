@@ -17,7 +17,7 @@ local function with_midgame_ad(self, on_done)
 		on_done(self)
 		return
 	end --plansza 1 lub nie ma reklamy wywolaj przekazywana funkcje on_done
-	crazygames.gameplay_stop()
+	--crazygames.gameplay_stop()
 	sound.set_group_gain("master", 0)
 	crazygames.show_midgame_ad(function(self, result)
 		sound.set_group_gain("master", 1)
@@ -43,6 +43,7 @@ function on_message(self, message_id, message, sender)
 	elseif message_id == hash("next_level") then
 		if self.loading then return end
 		self.loading = true
+		if cg_ready() then crazygames.gameplay_stop() end
 			with_midgame_ad(self, function(self)
 				msg.post(LEVELS[self.index], "unload")
 			end)
