@@ -56591,11 +56591,6 @@ layers {
     tile: 127
   }
   cell {
-    x: 172
-    y: -2
-    tile: 127
-  }
-  cell {
     x: 186
     y: -2
     tile: 127

@@ -69,7 +69,8 @@ function update(self, dt)
 
 	--wrap cat jesli zmienna w edyt true (dla bossa)
 	local HALF_WIDTH = 8 --16 px ma kot
-	if self.wrap_screen then
+	--
+	if self.not_go_above_screen then
 		if position.x < 0 +  HALF_WIDTH then
 			position.x = 0 + HALF_WIDTH 
 		elseif position.x > SCREEN_W - HALF_WIDTH then
