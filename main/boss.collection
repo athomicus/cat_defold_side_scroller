@@ -1826,6 +1826,13 @@ embedded_instances {
   "gain: 0.6\\n"
   "\"\n"
   "}\n"
+  "embedded_components {\n"
+  "  id: \"here\"\n"
+  "  type: \"sound\"\n"
+  "  data: \"sound: \\\"/main/sfx/here-comes-the-boss.wav\\\"\\n"
+  "gain: 0.7\\n"
+  "\"\n"
+  "}\n"
   ""
   position {
     x: 277.0

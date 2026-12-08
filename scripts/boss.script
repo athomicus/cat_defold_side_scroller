@@ -9,6 +9,8 @@ local STATE = {
 }
 
 function init(self)
+	sound.play("#here")
+	--self.play_boss_appear = true
 	set_state(self,STATE.MOVE) 
 	
 end
