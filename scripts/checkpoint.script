@@ -15,5 +15,7 @@ function on_message(self, message_id, message, sender)
 		msg.url(nil, message.other_id, "player"),
 		"checkpoint"
 	)
+
+	--msg.post("player#player", "checkpoint")
 end
 end
