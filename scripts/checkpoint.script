@@ -1,8 +1,16 @@
+function init(self)
+	self.checkpoint_play_sound = true
+end
+
 function on_message(self, message_id, message, sender)
 	if message_id == hash("trigger_response")
 	and message.enter
 	and message.other_group == hash("player") then
-
+		if self.checkpoint_play_sound then
+			sound.play("#checkpoint_sound")
+			self.checkpoint_play_sound = false
+			
+		end
 		msg.post(
 		msg.url(nil, message.other_id, "player"),
 		"checkpoint"

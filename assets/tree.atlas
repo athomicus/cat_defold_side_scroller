@@ -7,4 +7,7 @@ images {
 images {
   image: "/assets/boss.png"
 }
+images {
+  image: "/assets/opis.png"
+}
 extrude_borders: 2
