@@ -6,6 +6,7 @@ local GLOW_COLOR = vmath.vector4(0.1, 0.5, 1.0, 0.6)  -- poswiata
 local CORE_COLOR = vmath.vector4(0.8, 1.0, 1.0, 1.0)  -- rdzen
 
 function init(self)
+	self.stopped = false
 	sound.play("#generator")
 	self.time = 0
 	particlefx.play("#sparks")
@@ -21,6 +22,8 @@ function init(self)
 end
 
 function update(self, dt)
+
+	if self.stopped then return end
 	self.time = self.time + dt
 
 	local pos = go.get_position()
@@ -34,6 +37,14 @@ function update(self, dt)
 end
 
 function on_message(self, message_id, message, sender)
+	if message_id == hash("stop") then
+		self.stopped = true
+		go.cancel_animations(".", "position.x")
+		sound.stop("#generator")
+		return
+	end
+	if self.stopped then return end
+	
 	if message_id == hash("trigger_response") and message.enter then
 
 		-- if self.barrier_jump_back then
