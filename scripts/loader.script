@@ -29,7 +29,7 @@ end
 function init(self)
 	--print("ADRES LOADERA:", msg.url())
 	msg.post(".", "acquire_input_focus")   -- klawisze muszą przejść przez ładowarkę
-	self.index = 1
+	self.index = 2                         -- pomijamy ekran tytulowy (#level1) przy pierwszym starcie
 	self.loading = false
 	msg.post(LEVELS[self.index], "async_load") --zaladuj plansze
 end
@@ -38,28 +38,21 @@ function on_message(self, message_id, message, sender)
 	if message_id == hash("proxy_loaded") then
 		msg.post(sender, "enable")
 		self.loading = false
-		if cg_ready() then crazygames.gameplay_start() end
+		-- gameplay_start tylko w rozgrywce, nie na ekranie tytulowym
+		if self.index ~= 1 and cg_ready() then crazygames.gameplay_start() end
 
 	elseif message_id == hash("next_level") then
 		if self.loading then return end
 		self.loading = true
-		if cg_ready() then crazygames.gameplay_stop() end
+		-- gameplay_stop tylko gdy wychodzimy z rozgrywki
+		if self.index ~= 1 and cg_ready() then crazygames.gameplay_stop() end
 			with_midgame_ad(self, function(self)
 				msg.post(LEVELS[self.index], "unload")
 			end)
 
--- 	if message_id == hash("proxy_loaded") then
--- 		msg.post(sender, "enable")         -- plansza wczytana: uruchom ją
--- 		self.loading = false
--- 
--- 	elseif message_id == hash("next_level") then
--- 		if self.loading then return end    -- ignoruj podwójne dotknięcie
--- 		self.loading = true
--- 		msg.post(LEVELS[self.index], "unload")
--- 
 	elseif message_id == hash("proxy_unloaded") then
 		
-		self.index = self.index % #LEVELS + 1   -- następna plansza (po ostatniej wraca do 1)
+		self.index = self.index % #LEVELS + 1   -- następna plansza (po ostatniej wraca do 1 = ekran z punktami)
 		msg.post(LEVELS[self.index], "async_load")
 		if self.index == 1 then
 			game_state.deaths = 0          -- powrót do pierwszej planszy = nowa gra
@@ -67,7 +60,3 @@ function on_message(self, message_id, message, sender)
 		
 	end
 end
-
-
-
-
