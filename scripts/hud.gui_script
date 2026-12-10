@@ -38,6 +38,7 @@ local function show_controls(self)
 	local ox = 80
 	local y_move = 450
 	local y_jump = 450
+	local y_restart = 400
 
 	-- MOVE: A D  i strzalki lewo/prawo
 	add_label(nodes, ox, y_move, "MOVE")
@@ -53,10 +54,11 @@ local function show_controls(self)
 	add_key(nodes, ox + 522,y_jump, 110, "SPACE")
 	add_key(nodes, ox + 604, y_jump, 40, "^")
 	add_key(nodes, ox + 650, y_jump, 40, "Z")
-	
 
-	-- AZERTY: Q (lewo) i Z (skok)
-	--add_label(nodes, ox + 260, 76, "AZERTY: Q Z")
+
+	-- RESTART: R (restart gry od pierwszej planszy)
+	add_label(nodes, ox + 40, y_restart, "RESTART")
+	add_key(nodes, ox + 80, y_restart, 40, "R")
 
 	self.controls = nodes
 
