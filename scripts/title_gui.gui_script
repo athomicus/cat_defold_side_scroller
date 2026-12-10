@@ -20,9 +20,9 @@ function init(self)
 	else
 		gui.set_text(self.score, tostring(game_state.death_score))
 
-		-- pulsowanie
+		-- pulsowanie (1.5 -> 2.0)
 		gui.set_scale(self.score, vmath.vector3(1.5, 1.5, 1))
-		gui.animate(self.score, "scale", vmath.vector3(4.0, 4.0, 1),
+		gui.animate(self.score, "scale", vmath.vector3(2.0, 2.0, 1),
 			gui.EASING_INOUTSINE, 0.7, 0, nil, gui.PLAYBACK_LOOP_PINGPONG)
 
 		-- kolysanie
