@@ -34,7 +34,7 @@ nodes {
   type: TYPE_TEXT
   text: "Your last cat has already lost"
   font: "main"
-  id: "yor_cat"
+  id: "a"
   inherit_alpha: true
   shadow_alpha: 0.02
 }
@@ -91,13 +91,13 @@ nodes {
   type: TYPE_TEXT
   text: "of its nine lives."
   font: "main"
-  id: "of_9"
+  id: "b"
   inherit_alpha: true
 }
 nodes {
   position {
     x: 489.0
-    y: 173.0
+    y: 188.0
   }
   size {
     x: 200.0
@@ -111,7 +111,7 @@ nodes {
   type: TYPE_TEXT
   text: "ENTER to start"
   font: "main"
-  id: "Enter"
+  id: "c"
   inherit_alpha: true
 }
 material: "/builtins/materials/gui.material"
