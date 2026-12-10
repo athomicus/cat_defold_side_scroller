@@ -4,7 +4,7 @@ local BLINKS = 3
 local HALF = 0.05
 
 -- nakladka sterowania
-local CONTROLS_SHOW_TIME = 8   -- sekundy widocznosci
+local CONTROLS_SHOW_TIME = 9   -- sekundy widocznosci
 local CONTROLS_FADE_TIME = 1   -- sekundy znikania
 local KEY_EDGE = vmath.vector4(0.85, 0.85, 0.9, 1)
 local KEY_BG = vmath.vector4(0.12, 0.12, 0.16, 1)
@@ -35,25 +35,28 @@ end
 
 local function show_controls(self)
 	local nodes = {}
-	local ox = 393
-	local y_move = 100
-	local y_jump = 52
+	local ox = 80
+	local y_move = 450
+	local y_jump = 450
 
 	-- MOVE: A D  i strzalki lewo/prawo
 	add_label(nodes, ox, y_move, "MOVE")
 	add_key(nodes, ox + 40, y_move, 40, "A")
-	add_key(nodes, ox + 84, y_move, 40, "D")
+	add_key(nodes, ox + 88, y_move, 40, "D")
 	add_key(nodes, ox + 150, y_move, 40, "<")
-	add_key(nodes, ox + 194, y_move, 40, ">")
+	add_key(nodes, ox + 200, y_move, 40, ">")
+	add_key(nodes, ox + 250, y_move, 40, "Q")	
 
 	-- JUMP: W, SPACE, strzalka w gore
-	add_label(nodes, ox, y_jump, "JUMP")
-	add_key(nodes, ox + 40, y_jump, 40, "W")
-	add_key(nodes, ox + 131, y_jump, 110, "SPACE")
-	add_key(nodes, ox + 214, y_jump, 40, "^")
+	add_label(nodes, ox + 400, y_jump, "JUMP")
+	add_key(nodes, ox + 440, y_jump, 40, "W")
+	add_key(nodes, ox + 522,y_jump, 110, "SPACE")
+	add_key(nodes, ox + 604, y_jump, 40, "^")
+	add_key(nodes, ox + 650, y_jump, 40, "Z")
+	
 
 	-- AZERTY: Q (lewo) i Z (skok)
-	add_label(nodes, ox + 260, 76, "AZERTY: Q Z")
+	--add_label(nodes, ox + 260, 76, "AZERTY: Q Z")
 
 	self.controls = nodes
 
