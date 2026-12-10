@@ -1,5 +1,72 @@
+local game_state = require("main.game_state")
+
 local BLINKS = 3
 local HALF = 0.05
+
+-- nakladka sterowania
+local CONTROLS_SHOW_TIME = 8   -- sekundy widocznosci
+local CONTROLS_FADE_TIME = 1   -- sekundy znikania
+local KEY_EDGE = vmath.vector4(0.85, 0.85, 0.9, 1)
+local KEY_BG = vmath.vector4(0.12, 0.12, 0.16, 1)
+local KEY_TEXT = vmath.vector4(1, 1, 1, 1)
+local LABEL_COLOR = vmath.vector4(1, 0.85, 0.3, 1)
+
+local function add_key(list, x, y, w, label)
+	local edge = gui.new_box_node(vmath.vector3(x, y, 0), vmath.vector3(w + 4, 44, 0))
+	gui.set_color(edge, KEY_EDGE)
+	local cap = gui.new_box_node(vmath.vector3(x, y, 0), vmath.vector3(w, 40, 0))
+	gui.set_color(cap, KEY_BG)
+	local txt = gui.new_text_node(vmath.vector3(x, y, 0), label)
+	gui.set_font(txt, "main")
+	gui.set_pivot(txt, gui.PIVOT_CENTER)
+	gui.set_color(txt, KEY_TEXT)
+	list[#list + 1] = edge
+	list[#list + 1] = cap
+	list[#list + 1] = txt
+end
+
+local function add_label(list, x, y, label)
+	local txt = gui.new_text_node(vmath.vector3(x, y, 0), label)
+	gui.set_font(txt, "main")
+	gui.set_pivot(txt, gui.PIVOT_E)
+	gui.set_color(txt, LABEL_COLOR)
+	list[#list + 1] = txt
+end
+
+local function show_controls(self)
+	local nodes = {}
+	local ox = 393
+	local y_move = 100
+	local y_jump = 52
+
+	-- MOVE: A D  i strzalki lewo/prawo
+	add_label(nodes, ox, y_move, "MOVE")
+	add_key(nodes, ox + 40, y_move, 40, "A")
+	add_key(nodes, ox + 84, y_move, 40, "D")
+	add_key(nodes, ox + 150, y_move, 40, "<")
+	add_key(nodes, ox + 194, y_move, 40, ">")
+
+	-- JUMP: W, SPACE, strzalka w gore
+	add_label(nodes, ox, y_jump, "JUMP")
+	add_key(nodes, ox + 40, y_jump, 40, "W")
+	add_key(nodes, ox + 131, y_jump, 110, "SPACE")
+	add_key(nodes, ox + 214, y_jump, 40, "^")
+
+	-- AZERTY: Q (lewo) i Z (skok)
+	add_label(nodes, ox + 260, 76, "AZERTY: Q Z")
+
+	self.controls = nodes
+
+	self.controls_timer = timer.delay(CONTROLS_SHOW_TIME, false, function()
+		for _, node in ipairs(nodes) do
+			gui.animate(node, "color.w", 0, gui.EASING_LINEAR, CONTROLS_FADE_TIME, 0, function(self, n)
+				gui.delete_node(n)
+			end)
+		end
+		self.controls = nil
+		self.controls_timer = nil
+	end)
+end
 
 local function blink(self, times)
 	if times == 0 then
@@ -23,6 +90,19 @@ function init(self)
 	self.icon_node = gui.get_node("box")
 	self.win_node = gui.get_node("you_win")
 	gui.set_enabled(self.win_node, false)
+
+	-- nakladka tylko raz, na pierwszej planszy
+	if not game_state.controls_shown then
+		game_state.controls_shown = true
+		show_controls(self)
+	end
+end
+
+function final(self)
+	if self.controls_timer then
+		timer.cancel(self.controls_timer)
+		self.controls_timer = nil
+	end
 end
 
 function on_message(self, message_id, message, sender)
@@ -32,7 +112,5 @@ function on_message(self, message_id, message, sender)
 	elseif message_id == hash("show_win") then
 		gui.set_enabled(self.win_node, true)
 		gui.animate(self.win_node, "euler.z", 6, gui.EASING_INOUTSINE, 0.6, 0, nil, gui.PLAYBACK_LOOP_PINGPONG)
-		
-		
 	end
 end

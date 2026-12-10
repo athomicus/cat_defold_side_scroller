@@ -3,6 +3,10 @@ fonts {
   name: "always_on_top"
   font: "/builtins/fonts/debug/always_on_top.font"
 }
+fonts {
+  name: "main"
+  font: "/assets/font/main.font"
+}
 textures {
   name: "hud_atlas"
   texture: "/gui/hud_atlas.atlas"
