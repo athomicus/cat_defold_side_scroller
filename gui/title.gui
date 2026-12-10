@@ -18,7 +18,7 @@ textures {
 nodes {
   position {
     x: 485.0
-    y: 393.0
+    y: 391.0
   }
   type: TYPE_BOX
   texture: "tree/logo1"
@@ -29,7 +29,7 @@ nodes {
 nodes {
   position {
     x: 483.0
-    y: 300.0
+    y: 264.0
   }
   size {
     x: 200.0
@@ -45,7 +45,7 @@ nodes {
 nodes {
   position {
     x: 483.0
-    y: 260.0
+    y: 224.0
   }
   size {
     x: 200.0
@@ -65,23 +65,7 @@ nodes {
 nodes {
   position {
     x: 484.0
-    y: 64.0
-  }
-  scale {
-    x: 0.7
-    y: 0.7
-    z: 0.7
-  }
-  type: TYPE_BOX
-  texture: "tree/opis"
-  id: "box1"
-  inherit_alpha: true
-  size_mode: SIZE_MODE_AUTO
-}
-nodes {
-  position {
-    x: 484.0
-    y: 219.0
+    y: 191.0
   }
   size {
     x: 200.0
@@ -95,8 +79,8 @@ nodes {
 }
 nodes {
   position {
-    x: 489.0
-    y: 182.0
+    x: 482.0
+    y: 82.0
   }
   size {
     x: 200.0
