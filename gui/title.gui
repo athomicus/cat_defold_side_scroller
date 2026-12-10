@@ -7,6 +7,10 @@ fonts {
   name: "main"
   font: "/assets/font/main.font"
 }
+fonts {
+  name: "score"
+  font: "/assets/font/score.font"
+}
 textures {
   name: "tree"
   texture: "/assets/tree.atlas"
@@ -41,12 +45,7 @@ nodes {
 nodes {
   position {
     x: 483.0
-    y: 260.0
-  }
-  scale {
-    x: 1.5
-    y: 1.5
-    z: 1.5
+    y: 266.0
   }
   size {
     x: 200.0
@@ -58,7 +57,7 @@ nodes {
   }
   type: TYPE_TEXT
   text: "0"
-  font: "main"
+  font: "score"
   id: "score"
   inherit_alpha: true
   shadow_alpha: 0.02
