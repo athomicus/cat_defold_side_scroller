@@ -11,6 +11,14 @@ key_trigger {
   action: "right"
 }
 key_trigger {
+  input: KEY_Z
+  action: "up"
+}
+key_trigger {
+  input: KEY_Q
+  action: "left"
+}
+key_trigger {
   input: KEY_SPACE
   action: "up"
 }
@@ -29,14 +37,6 @@ key_trigger {
 key_trigger {
   input: KEY_ENTER
   action: "start_game"
-}
-key_trigger {
-  input: KEY_R
-  action: "start_game"
-}
-key_trigger {
-  input: KEY_L
-  action: "nlt_1"
 }
 mouse_trigger {
   input: MOUSE_BUTTON_1
