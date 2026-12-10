@@ -29,7 +29,7 @@ nodes {
 nodes {
   position {
     x: 483.0
-    y: 298.0
+    y: 300.0
   }
   size {
     x: 200.0
@@ -45,7 +45,7 @@ nodes {
 nodes {
   position {
     x: 483.0
-    y: 266.0
+    y: 260.0
   }
   size {
     x: 200.0
@@ -81,7 +81,7 @@ nodes {
 nodes {
   position {
     x: 484.0
-    y: 228.0
+    y: 219.0
   }
   size {
     x: 200.0
@@ -96,7 +96,7 @@ nodes {
 nodes {
   position {
     x: 489.0
-    y: 188.0
+    y: 182.0
   }
   size {
     x: 200.0
@@ -109,7 +109,7 @@ nodes {
   }
   type: TYPE_TEXT
   text: "ENTER to start"
-  font: "main"
+  font: "score"
   id: "c"
   inherit_alpha: true
 }
