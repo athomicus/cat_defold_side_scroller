@@ -1,0 +1,4 @@
+font: "/assets/font/Fredoka/static/Fredoka-Medium.ttf"
+material: "/builtins/fonts/font.material"
+size: 36
+characters: " !\"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~"

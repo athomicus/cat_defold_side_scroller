@@ -13,7 +13,6 @@ local MAX_FALL_SPEED = -900
 local JUMP_ANIM = hash("jump")
 local IDLE_ANIM = hash("idle")
 local FORCED_RUN_TIME = 0.2   -- ile sekund kot sam biegnie w prawo po trafieniu
-local NEXT_LEVEL_TEMPORARY = hash("nlt")
 local apply_correction --Func
 local play_animation --Func
 
@@ -126,8 +125,6 @@ function on_input(self, action_id, action)
 			sound.play("#jump")
 			self.grounded = false
 		end
-	elseif action_id == NEXT_LEVEL_TEMPORARY and action.pressed then
-		msg.post("loader:/loader#loader", "next_level")
 	end
 	
 end
@@ -215,6 +212,7 @@ function on_message(self, message_id, message, sender)
 end
 
 
+
 	function apply_correction(self, message)
 		local normal = message.normal
 		local proj = vmath.dot(self.correction, normal)
@@ -238,17 +236,3 @@ function play_animation(self, animation)
 	self.animation = animation
 	sprite.play_flipbook("#sprite", animation)
 end
-
-
-
-
-
-
-
-
-
-
-
-
-
-

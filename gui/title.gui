@@ -3,6 +3,14 @@ fonts {
   name: "always_on_top"
   font: "/builtins/fonts/debug/always_on_top.font"
 }
+fonts {
+  name: "main"
+  font: "/assets/font/main.font"
+}
+fonts {
+  name: "score"
+  font: "/assets/font/score.font"
+}
 textures {
   name: "tree"
   texture: "/assets/tree.atlas"
@@ -10,7 +18,7 @@ textures {
 nodes {
   position {
     x: 485.0
-    y: 393.0
+    y: 391.0
   }
   type: TYPE_BOX
   texture: "tree/logo1"
@@ -21,36 +29,23 @@ nodes {
 nodes {
   position {
     x: 483.0
-    y: 243.0
+    y: 264.0
   }
   size {
     x: 200.0
     y: 100.0
   }
   type: TYPE_TEXT
-  text: "Your last cat has already lost\n"
-  "\n"
-  "\n"
-  "\n"
-  "\n"
-  " of its nine lives.\n"
-  "\n"
-  "ENTER to start\n"
-  ""
-  font: "always_on_top"
-  id: "text"
+  text: "Your last cat has already lost"
+  font: "main"
+  id: "a"
   inherit_alpha: true
   shadow_alpha: 0.02
 }
 nodes {
   position {
     x: 483.0
-    y: 254.0
-  }
-  scale {
-    x: 1.5
-    y: 1.5
-    z: 1.5
+    y: 224.0
   }
   size {
     x: 200.0
@@ -61,7 +56,8 @@ nodes {
     z: 0.0
   }
   type: TYPE_TEXT
-  font: "always_on_top"
+  text: "0"
+  font: "score"
   id: "score"
   inherit_alpha: true
   shadow_alpha: 0.02
@@ -69,18 +65,37 @@ nodes {
 nodes {
   position {
     x: 484.0
-    y: 64.0
+    y: 191.0
   }
-  scale {
-    x: 0.7
-    y: 0.7
-    z: 0.7
+  size {
+    x: 200.0
+    y: 100.0
   }
-  type: TYPE_BOX
-  texture: "tree/opis"
-  id: "box1"
+  type: TYPE_TEXT
+  text: "of its nine lives."
+  font: "main"
+  id: "b"
   inherit_alpha: true
-  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  position {
+    x: 482.0
+    y: 82.0
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  color {
+    x: 0.8
+    y: 0.2
+    z: 0.2
+  }
+  type: TYPE_TEXT
+  text: "ENTER to start"
+  font: "score"
+  id: "c"
+  inherit_alpha: true
 }
 material: "/builtins/materials/gui.material"
 adjust_reference: ADJUST_REFERENCE_PARENT
