@@ -8,7 +8,7 @@ function init(self)
 	self.score = gui.get_node("score")   -- liczba smierci
 	local b = gui.get_node("b")          -- "of its nine lives."
 	local c = gui.get_node("c")          -- "ENTER to start" (zawsze widoczny)
-
+	self.play_btn = gui.get_node("play_btn")
 	-- pierwsze uruchomienie (0 smierci): pokaz tylko ENTER
 	local has_score = game_state.death_score > 0
 	gui.set_enabled(a, has_score)

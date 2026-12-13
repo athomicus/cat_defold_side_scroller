@@ -91,6 +91,7 @@ local function blink(self, times)
 end
 
 function init(self)
+	
 	self.deaths_node = gui.get_node("deaths")
 	self.icon_node = gui.get_node("box")
 	self.win_node = gui.get_node("you_win")

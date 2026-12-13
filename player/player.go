@@ -51,7 +51,7 @@ embedded_components {
   id: "die_sound"
   type: "sound"
   data: "sound: \"/main/sfx/cat_die.ogg\"\n"
-  "gain: 0.8\n"
+  "gain: 0.9\n"
   "speed: 1.2\n"
   ""
 }
@@ -74,7 +74,7 @@ embedded_components {
   type: "sound"
   data: "sound: \"/main/sfx/step.ogg\"\n"
   "looping: 1\n"
-  "gain: 0.2\n"
+  "gain: 0.3\n"
   "speed: 0.5\n"
   ""
 }
