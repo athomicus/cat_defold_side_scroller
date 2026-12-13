@@ -48,5 +48,5 @@ mouse_trigger {
 }
 touch_trigger {
   input: TOUCH_MULTI
-  action: ""
+  action: "touch_multi"
 }
