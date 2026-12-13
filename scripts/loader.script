@@ -2,6 +2,7 @@
 local game_state = require("main.game_state")
 local LEVELS = { "#level1", "#level2","#level3","#level4" }   -- id komponentów proxy, po kolei
 local RESTART = hash("restart")
+local ADS_ENABLED = false   -- Basic Launch: reklamy i tak sa wylaczone (Full Launch: zmien na true)
 
 
 --==================================  CRAZY GAMES BANNER Med ===================
@@ -14,7 +15,7 @@ end
 local function with_midgame_ad(self, on_done)
 	local leaving_title = (self.index == 1)  or (self.index == #LEVELS)-- for 1-> true , rest = false
 
-	if leaving_title or not cg_ready() then
+	if leaving_title or not ADS_ENABLED or not cg_ready() then
 		on_done(self)
 		return
 	end --plansza 1 lub nie ma reklamy wywolaj przekazywana funkcje on_done
