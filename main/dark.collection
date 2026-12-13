@@ -3,7 +3,7 @@ instances {
   id: "player"
   prototype: "/player/player.go"
   position {
-    x: 50.0
+    x: 310.0
     y: 52.0
     z: 0.1
   }
@@ -57,27 +57,11 @@ instances {
   }
 }
 instances {
-  id: "gear5"
-  prototype: "/assets/gear64.go"
-  position {
-    x: 239.0
-    y: 117.0
-  }
-}
-instances {
   id: "gear6"
   prototype: "/assets/gear64.go"
   position {
     x: 753.0
     y: 213.0
-  }
-}
-instances {
-  id: "gear64"
-  prototype: "/assets/gear64.go"
-  position {
-    x: 144.0
-    y: 26.0
   }
 }
 instances {
@@ -228,9 +212,7 @@ embedded_instances {
   children: "gear2"
   children: "gear3"
   children: "gear4"
-  children: "gear5"
   children: "gear6"
-  children: "gear64"
   children: "gear641"
   children: "gear7"
   children: "gear8"

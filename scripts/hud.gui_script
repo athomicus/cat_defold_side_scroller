@@ -111,6 +111,10 @@ function init(self)
 	game_state.touch_left = false
 	game_state.touch_right = false
 	game_state.touch_jump = false
+
+	gui.set_alpha(self.btn_left, 0.4)
+	gui.set_alpha(self.btn_right, 0.4)
+	gui.set_alpha(self.btn_jump, 0.4)
 end
 
 function final(self)
