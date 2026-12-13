@@ -51,13 +51,15 @@ function set_state(self,state)
 		timer.delay(wait, false, function() set_state(self, STATE.ATTACK) end)
 	elseif (self.state == STATE.DONE) then
 		finish(self)
+
+	elseif (self.state == STATE.ATTACK) then
 		if self.surprise then
 			self.attack_speed = SURPRISE_SPEED
 		else
 			self.attack_speed = math.random(ATTACK_SPEED_MIN, ATTACK_SPEED_MAX)
 		end
 		boss_attack(self)
-
+		
 	elseif (self.state == STATE.BACK) then
 		boss_back(self)
 	
