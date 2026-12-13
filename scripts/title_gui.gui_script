@@ -1,6 +1,6 @@
 local game_state = require("main.game_state")
 local START = hash("start_game")
-
+local TOUCH = hash("touch")   -- lewy przycisk myszy i pojedynczy dotyk
 function init(self)
 	msg.post(".", "acquire_input_focus")
 
@@ -33,7 +33,10 @@ function init(self)
 end
 
 function on_input(self, action_id, action)
-	if action_id == START and action.pressed then
+	local tapped = action_id == TOUCH and action.pressed
+	and gui.pick_node(self.play_btn, action.x, action.y)
+
+	if (action_id == START and action.pressed) or tapped then
 		msg.post("loader:/loader#loader", "next_level")
 		return true
 	end

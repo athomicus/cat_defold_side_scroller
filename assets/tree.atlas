@@ -8,6 +8,6 @@ images {
   image: "/assets/boss.png"
 }
 images {
-  image: "/assets/opis.png"
+  image: "/assets/mobile_buttons/button_square_wide.png"
 }
 extrude_borders: 2

@@ -79,20 +79,42 @@ nodes {
 }
 nodes {
   position {
+    x: 487.0
+    y: 81.0
+  }
+  color {
+    x: 0.9019608
+    y: 0.9019608
+    z: 0.9019608
+  }
+  type: TYPE_BOX
+  texture: "tree/button_square_wide"
+  id: "play_btn"
+  size_mode: SIZE_MODE_AUTO
+}
+nodes {
+  position {
     x: 482.0
     y: 82.0
+    z: 0.2
+  }
+  scale {
+    x: 0.8
+    y: 0.8
+    z: 0.8
   }
   size {
     x: 200.0
     y: 100.0
   }
   color {
-    x: 0.8
-    y: 0.2
-    z: 0.2
+    x: 0.0
+    y: 0.0
+    z: 0.0
   }
   type: TYPE_TEXT
-  text: "ENTER to start"
+  text: "TAP or ENTER \n"
+  "to play again"
   font: "score"
   id: "c"
   inherit_alpha: true

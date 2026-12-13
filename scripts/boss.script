@@ -1,5 +1,7 @@
 local ATTACK_SPEED_MIN = 600
 local ATTACK_SPEED_MAX = 1100
+local SURPRISE_CHANCE = 0.3   -- 30% atakow jest z zaskoczenia
+local SURPRISE_SPEED = 1500   -- predkosc spadania przy ataku z zaskoczenia
 local STATE = {
 	MOVE = "move_over_player",
 	WAIT = "wait_moment",
@@ -9,6 +11,7 @@ local STATE = {
 }
 
 function init(self)
+	math.randomseed(os.time())
 	sound.play("#here")
 	--self.play_boss_appear = true
 	set_state(self,STATE.MOVE) 
@@ -17,7 +20,13 @@ end
 
 
 function move_over(self, move_to_x)
-	local t = 0.5 + math.random() * 0.5
+	local t
+	if self.surprise then
+		t = 0.15 + math.random() * 0.1   -- blyskawiczny dolot
+	else
+		t = 0.5 + math.random() * 0.5
+	end
+	
 	go.animate(".", "position.x", go.PLAYBACK_ONCE_FORWARD, move_to_x, go.EASING_OUTCUBIC, t, 0,
 	function() set_state(self, STATE.WAIT) end)
 end
@@ -27,13 +36,26 @@ function set_state(self,state)
 	if (self.state == STATE.MOVE) then
 		local player_pos = go.get_position("/player")
 		local player_x = player_pos.x
+		self.surprise = math.random() < SURPRISE_CHANCE
+		if self.surprise then
+			go.animate("#sprite", "tint.w", go.PLAYBACK_ONCE_PINGPONG, 0.3, go.EASING_LINEAR, 0.15)
+		end
 		move_over(self, player_x)
 	elseif (self.state == STATE.WAIT) then
-		timer.delay(0.1, false, function() set_state(self, STATE.ATTACK) end)
+		local wait
+		if self.surprise then
+			wait = 0
+		else
+			wait = 0.1 + math.random() * 0.6   -- czasem zawisnie dluzej i zmyli gracza
+		end
+		timer.delay(wait, false, function() set_state(self, STATE.ATTACK) end)
 	elseif (self.state == STATE.DONE) then
 		finish(self)
-	elseif (self.state == STATE.ATTACK) then
-		self.attack_speed = math.random(ATTACK_SPEED_MIN, ATTACK_SPEED_MAX)
+		if self.surprise then
+			self.attack_speed = SURPRISE_SPEED
+		else
+			self.attack_speed = math.random(ATTACK_SPEED_MIN, ATTACK_SPEED_MAX)
+		end
 		boss_attack(self)
 
 	elseif (self.state == STATE.BACK) then
