@@ -291,7 +291,7 @@ embedded_instances {
   "embedded_components {\n"
   "  id: \"checkpoint_sound\"\n"
   "  type: \"sound\"\n"
-  "  data: \"sound: \\\"/main/sfx/checkpoint.wav\\\"\\n"
+  "  data: \"sound: \\\"/main/sfx/checkpoint.ogg\\\"\\n"
   "gain: 0.7\\n"
   "\"\n"
   "}\n"

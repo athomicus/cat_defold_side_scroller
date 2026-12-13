@@ -14,7 +14,7 @@ textures {
 nodes {
   position {
     x: 851.0
-    y: 505.0
+    y: 497.0
   }
   size {
     x: 150.0
@@ -32,7 +32,7 @@ nodes {
 nodes {
   position {
     x: 905.0
-    y: 510.0
+    y: 502.0
   }
   scale {
     x: 0.7

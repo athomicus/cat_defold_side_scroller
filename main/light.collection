@@ -98,7 +98,7 @@ embedded_instances {
   "embedded_components {\n"
   "  id: \"generator\"\n"
   "  type: \"sound\"\n"
-  "  data: \"sound: \\\"/main/sfx/generator2.wav\\\"\\n"
+  "  data: \"sound: \\\"/main/sfx/generator2.ogg\\\"\\n"
   "looping: 1\\n"
   "gain: 0.7\\n"
   "\"\n"
