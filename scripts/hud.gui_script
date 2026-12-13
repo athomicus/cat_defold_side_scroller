@@ -91,6 +91,9 @@ local function blink(self, times)
 end
 
 function init(self)
+	self.btn_restart = gui.get_node("restart_btn")
+	--gui.set_alpha(self.btn_restart, 0.4)
+	
 	self.deaths_node = gui.get_node("deaths")
 	self.icon_node = gui.get_node("box")
 	self.win_node = gui.get_node("you_win")
@@ -101,6 +104,20 @@ function init(self)
 		game_state.controls_shown = true
 		show_controls(self)
 	end
+
+	msg.post(".", "acquire_input_focus")
+
+	self.btn_left = gui.get_node("left")
+	self.btn_right = gui.get_node("right")
+	self.btn_jump = gui.get_node("jump")
+
+	game_state.touch_left = false
+	game_state.touch_right = false
+	game_state.touch_jump = false
+
+	gui.set_alpha(self.btn_left, 0.4)
+	gui.set_alpha(self.btn_right, 0.4)
+	gui.set_alpha(self.btn_jump, 0.4)
 end
 
 function final(self)
@@ -109,6 +126,30 @@ function final(self)
 		self.controls_timer = nil
 	end
 end
+
+
+function on_input(self, action_id, action)
+	if action_id ~= hash("touch_multi") then
+		return
+	end
+
+	local l, r, j = false, false, false
+	for _, t in ipairs(action.touch or {}) do
+		if t.pressed and gui.pick_node(self.btn_restart, t.x, t.y) then
+			msg.post("loader:/loader#loader", "restart_game")
+		end
+		if not t.released then
+			if gui.pick_node(self.btn_left, t.x, t.y) then l = true end
+			if gui.pick_node(self.btn_right, t.x, t.y) then r = true end
+			if gui.pick_node(self.btn_jump, t.x, t.y) then j = true end
+		end
+	end
+
+	game_state.touch_left = l
+	game_state.touch_right = r
+	game_state.touch_jump = j
+end
+
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("set_deaths") then

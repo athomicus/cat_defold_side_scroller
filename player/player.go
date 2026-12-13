@@ -50,7 +50,7 @@ embedded_components {
 embedded_components {
   id: "die_sound"
   type: "sound"
-  data: "sound: \"/main/sfx/cat_die.wav\"\n"
+  data: "sound: \"/main/sfx/cat_die.ogg\"\n"
   "gain: 0.8\n"
   "speed: 1.2\n"
   ""
@@ -58,13 +58,13 @@ embedded_components {
 embedded_components {
   id: "voltage"
   type: "sound"
-  data: "sound: \"/main/sfx/high-voltage.wav\"\n"
+  data: "sound: \"/main/sfx/high-voltage.ogg\"\n"
   ""
 }
 embedded_components {
   id: "jump"
   type: "sound"
-  data: "sound: \"/main/sfx/jump.wav\"\n"
+  data: "sound: \"/main/sfx/jump.ogg\"\n"
   "gain: 0.5\n"
   "speed: 2.0\n"
   ""
@@ -72,9 +72,9 @@ embedded_components {
 embedded_components {
   id: "step"
   type: "sound"
-  data: "sound: \"/main/sfx/step.wav\"\n"
+  data: "sound: \"/main/sfx/step.ogg\"\n"
   "looping: 1\n"
-  "gain: 0.1\n"
+  "gain: 0.5\n"
   "speed: 0.5\n"
   ""
 }
