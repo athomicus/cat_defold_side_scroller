@@ -27,6 +27,16 @@ local function with_midgame_ad(self, on_done)
 end
 --=============================================================================
 
+
+local function restart_game(self)
+	if self.index == 1 or self.loading then return end   -- nie na tytule i nie w trakcie ladowania
+	self.loading = true
+	self.restarting = true
+	if cg_ready() then crazygames.gameplay_stop() end
+	msg.post(LEVELS[self.index], "unload")
+end
+
+
 function init(self)
 	--print("ADRES LOADERA:", msg.url())
 	msg.post(".", "acquire_input_focus")   -- klawisze muszą przejść przez ładowarkę
@@ -39,11 +49,7 @@ end
 -- klawisz R: restart gry (powrot do pierwszej planszy rozgrywki, zerowanie smierci)
 function on_input(self, action_id, action)
 	if action_id == RESTART and action.pressed then
-		if self.index == 1 or self.loading then return end   -- nie na tytule i nie w trakcie ladowania
-		self.loading = true
-		self.restarting = true
-		if cg_ready() then crazygames.gameplay_stop() end
-		msg.post(LEVELS[self.index], "unload")
+		restart_game(self)
 		return true
 	end
 end
@@ -64,6 +70,8 @@ function on_message(self, message_id, message, sender)
 				msg.post(LEVELS[self.index], "unload")
 			end)
 
+	elseif message_id == hash("restart_game") then
+			restart_game(self)			
 	elseif message_id == hash("proxy_unloaded") then
 
 		if self.restarting then
